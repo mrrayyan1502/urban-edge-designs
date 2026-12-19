@@ -91,6 +91,8 @@ export default function Footer() {
               <li><Link to="/affiliate-disclosure" className="hover:text-[#c8ad7f]">Affiliate Disclosure</Link></li>
               <li><Link to="/editorial-policy" className="hover:text-[#c8ad7f]">Editorial Policy</Link></li>
               <li><Link to="/advertising-policy" className="hover:text-[#c8ad7f]">Advertising Policy</Link></li>
+              <li><Link to="/image-credits" className="hover:text-[#c8ad7f]">Image Credits</Link></li>
+              <li><Link to="/content-corrections" className="hover:text-[#c8ad7f]">Content Corrections</Link></li>
               <li><button type="button" onClick={() => window.dispatchEvent(new Event("ued:open-cookie-settings"))} className="hover:text-[#c8ad7f] text-left">Cookie Settings</button></li>
             </ul>
           </div>

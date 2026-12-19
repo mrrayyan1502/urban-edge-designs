@@ -75,6 +75,25 @@ export default function CategoryPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {"faqs" in category && Array.isArray((category as any).faqs) && (category as any).faqs.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": (category as any).faqs.map((faq: { question: string; answer: string }) => ({
+                "@type": "Question",
+                "name": faq.question,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": faq.answer
+                }
+              }))
+            })
+          }}
+        />
+      )}
       {/* Breadcrumb Bar */}
       <div className="bg-[#ebe3d5]/50 border-b border-[#ebe3d5] py-3 text-xs text-[#171611]/60 font-sans">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-2">
@@ -201,6 +220,53 @@ export default function CategoryPage() {
         )}
 
         <AdPlaceholder slot="Category Page Banner" />
+
+        {/* Editorial Space-Planning Guide & FAQs (SEO / AEO / AdSense Depth) */}
+        {"editorialGuide" in category && (category as any).editorialGuide && (
+          <div className="mt-16 pt-12 border-t border-[#ebe3d5] max-w-4xl">
+            <span className="text-xs uppercase tracking-widest text-[#8b6f47] font-bold">
+              Space-Planning Reference
+            </span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#171611] mt-1 mb-6">
+              {(category as any).editorialGuide.heading}
+            </h2>
+            <div className="space-y-4 text-sm sm:text-base text-[#171611]/85 leading-relaxed">
+              {(category as any).editorialGuide.paragraphs.map((p: string, idx: number) => (
+                <p key={idx}>{p}</p>
+              ))}
+            </div>
+            {(category as any).editorialGuide.keyRules && (
+              <div className="mt-8 bg-[#ebe3d5]/45 border border-[#ded4c2] rounded-2xl p-6">
+                <h3 className="font-serif text-lg font-bold text-[#171611] mb-3">
+                  Essential {category.name} Clearance &amp; Proportion Rules
+                </h3>
+                <ul className="space-y-2 text-sm text-[#171611]/85 list-disc pl-5">
+                  {(category as any).editorialGuide.keyRules.map((rule: string, idx: number) => (
+                    <li key={idx}>{rule}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+        )}
+
+        {"faqs" in category && Array.isArray((category as any).faqs) && (category as any).faqs.length > 0 && (
+          <div className="mt-12 pt-10 border-t border-[#ebe3d5] max-w-4xl">
+            <h2 className="font-serif text-2xl font-bold text-[#171611] mb-6">
+              Frequently Asked Questions: {category.name}
+            </h2>
+            <div className="space-y-4">
+              {(category as any).faqs.map((faq: { question: string; answer: string }, idx: number) => (
+                <div key={idx} className="bg-[#f8f5ee] border border-[#ded4c2] rounded-xl p-5">
+                  <h3 className="font-serif text-base font-bold text-[#171611] mb-2">
+                    {faq.question}
+                  </h3>
+                  <p className="text-sm text-[#171611]/80 leading-relaxed">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Category Shop the Look Section */}
         {categoryRooms.length > 0 && (

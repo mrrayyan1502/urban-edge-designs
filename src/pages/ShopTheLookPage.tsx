@@ -269,6 +269,22 @@ export default function ShopTheLookPage() {
                 </ul>
               </div>
             </section>
+
+            {"designBreakdown" in activeRoom && (activeRoom as any).designBreakdown && (
+              <section className="mt-12 pt-10 border-t border-[#ebe3d5] max-w-4xl">
+                <span className="text-xs uppercase tracking-widest text-[#8b6f47] font-bold">
+                  Room-by-Room Architecture
+                </span>
+                <h2 className="font-serif text-2xl font-bold text-[#171611] mt-1 mb-5">
+                  {(activeRoom as any).designBreakdown.heading}
+                </h2>
+                <div className="space-y-4 text-sm sm:text-base text-[#171611]/85 leading-relaxed">
+                  {(activeRoom as any).designBreakdown.paragraphs.map((p: string, idx: number) => (
+                    <p key={idx}>{p}</p>
+                  ))}
+                </div>
+              </section>
+            )}
           </div>
         </article>
       ) : (
@@ -366,6 +382,24 @@ export default function ShopTheLookPage() {
                 for complete details.
               </div>
             </div>
+          </div>
+
+          <div className="mt-16 pt-12 border-t border-[#ebe3d5] max-w-4xl space-y-5 text-sm sm:text-base text-[#171611]/85 leading-relaxed">
+            <span className="text-xs uppercase tracking-widest text-[#8b6f47] font-bold">
+              Curation Methodology
+            </span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#171611]">
+              How We Measure and Curate Small-Space Room Looks
+            </h2>
+            <p>
+              Standard furniture showrooms are staged in oversized lofts with 12-foot ceilings, which makes it nearly impossible to judge how a sofa, bed frame, or dining table will actually behave inside a 450-to-750-square-foot apartment. Every room lookbook on Urban Edge Design is built around real-world urban floor plans, strict walkway clearances, and visual weight management.
+            </p>
+            <p>
+              Before any piece is included in a lookbook, we evaluate three non-negotiable criteria: footprint-to-function ratio, raised-leg or open-base sightlines, and material durability under daily compact living. Raised-leg sofas (at least 5 to 6 inches off the floor) allow natural light and flooring to continue uninterrupted beneath the frame, preventing a narrow living room from feeling boxed in. Similarly, compact nightstands, wall-mounted sconces, and vertical bookcases free up valuable perimeter floor space.
+            </p>
+            <p>
+              When planning your own room from these lookbooks, always measure your primary circulation path first. Aim for 30 to 36 inches of clear walkway between major furniture zones, 14 to 18 inches between a sofa edge and coffee table, and at least 24 inches of clearance around a bed frame for comfortable movement and linen changes.
+            </p>
           </div>
 
           <AdPlaceholder slot="Shop the Look Gallery Bottom" />
