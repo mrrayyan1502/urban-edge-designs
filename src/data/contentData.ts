@@ -5606,8 +5606,8 @@ export const ARTICLES: Article[] = [
   {
   "id": "art-23",
   "slug": "small-balcony-ideas",
-  "title": "12 Brilliant Small Balcony Ideas for Compact Apartments",
-  "excerpt": "Transform your compact apartment balcony into a cozy outdoor sanctuary with space-saving fold-down tables, vertical railing planters, and weatherproof lighting.",
+  "title": "Small Balcony Ideas (2026): 17 Cozy, Rental-Friendly Layouts & Seating",
+  "excerpt": "Transform a tiny apartment balcony without drilling. Discover fold-down bistro sets, privacy screens, weatherproof rugs, and vertical planter layouts that fit 3x6 ft spaces.",
   "category": "Small Apartments",
   "roomSlug": "small-apartments",
   "style": "Warm Minimalist",
@@ -6474,8 +6474,8 @@ export const ARTICLES: Article[] = [
 {
     "id": "art-27",
     "slug": "narrow-living-room-layout-ideas-with-tv-and-dining",
-    "title": "Narrow Living Room Layout Ideas with TV and Dining",
-    "excerpt": "Narrow living room with a TV and a dining table? Use these zoning layouts, walkway widths and furniture sizes to fit both without the room feeling cramped.",
+    "title": "Long Narrow Living Room Layout with TV & Dining (Exact Spacing Guide)",
+    "excerpt": "Fix awkward bowling-alley living rooms. See proven furniture placements for a sofa, TV console, and compact dining table while keeping a clear 30-inch walkway.",
     "category": "Living Room",
     "roomSlug": "living-room",
     "style": "Contemporary",
@@ -8229,8 +8229,8 @@ export const ARTICLES: Article[] = [
   {
     "id": "art-34",
     "slug": "best-under-bed-storage-boxes-and-organizers",
-    "title": "8 Best Under-Bed Storage Boxes & Drawers for Small Bedrooms (2026 Review): Clearance & Dust-Proof Guide",
-    "excerpt": "Turn dead bedroom space into 500+ litres of clean storage. We review the 8 best under-bed storage containers, rolling wooden drawers, and vacuum fabric organizers with exact bed clearance benchmarks.",
+    "title": "Best Under Bed Storage Containers & Slim Rolling Boxes (2026 Tested)",
+    "excerpt": "Compare low-profile under-bed storage boxes (4 to 7 inches tall), zippered fabric bags, and rolling drawers that slide cleanly under tight bed frames.",
     "category": "Storage",
     "roomSlug": "storage",
     "style": "Warm Minimalist",
