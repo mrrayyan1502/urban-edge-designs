@@ -5607,7 +5607,7 @@ export const ARTICLES: Article[] = [
   "id": "art-23",
   "slug": "small-balcony-ideas",
   "title": "Small Balcony Ideas: 6 Rental-Friendly Layouts & Seating",
-  "excerpt": "Transform a tiny apartment balcony without drilling. Discover fold-down bistro sets, privacy screens, weatherproof rugs, and vertical planter layouts that fit 3x6 ft spaces.",
+  "excerpt": "Small balcony layouts by exact depth — 90cm, 120cm and 150cm — with renter-friendly, no-drill seating, railing tables and privacy screens that fit.",
   "category": "Small Apartments",
   "roomSlug": "small-apartments",
   "style": "Warm Minimalist",
@@ -5619,9 +5619,13 @@ export const ARTICLES: Article[] = [
   "pinterestImage": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=1200",
   "author": AUTHORS[0],
   "publishDate": "2026-09-28",
-  "updatedDate": "2026-10-06",
-  "readTime": "8 min read",
+  "updatedDate": "2026-12-29",
+  "readTime": "10 min read",
   "toc": [
+    {
+      "id": "depth-layouts",
+      "title": "Start With Your Depth: 90/120/150cm Layouts"
+    },
     {
       "id": "rail-tables",
       "title": "1. Install Fold-Down Railing Tables"
@@ -5653,8 +5657,27 @@ export const ARTICLES: Article[] = [
   ],
   "content": {
     "intro": "An apartment balcony is the ultimate urban luxury, offering fresh air, sunlight, and outdoor respite. Yet, because balconies are often under 1.5 meters deep, standard outdoor furniture clutters the deck and blocks balcony doors. With clever railing mounts, vertical planters, and folding seating, you can create an enchanting open-air haven.",
-    "quickAnswer": "To maximize a small apartment balcony without blocking floor circulation, mount a fold-down table directly to your balcony railing, hang tiered planters along vertical balustrades, lay a weather-resistant polypropylene rug, and choose folding acacia wood bistro chairs that tuck away during rain.",
+    "quickAnswer": "Measure your balcony depth first. At 90cm deep, use a clamp-on railing table and folding chairs side by side facing out. At 120cm, two chairs plus a small side table fit comfortably. At 150cm, you can add a 60cm table and a planter row while keeping a clear passage to the door. All six layouts below are renter-friendly and need no drilling.",
     "sections": [
+      {
+        "id": "depth-layouts",
+        "title": "Start With Your Balcony Depth: 90cm, 120cm and 150cm Layouts",
+        "paragraphs": [
+          "Balcony depth — wall to railing — decides everything. A folding chair is roughly 55cm deep when open, and you need knee room in front of it, so the same bistro set that works at 150cm blocks the door at 90cm. Measure at floor level, subtract any door swing, then use the table below. These are planning layouts worked out from furniture dimensions, not hands-on product tests — measure your own chairs before ordering.",
+          "Renters: check your tenancy and building rules before clamping anything to a railing. Keep the door swing and any fire-escape route completely clear, never let planters overhang the outside of the railing where they could fall, and make sure watering does not drip onto neighbours below. Clamp-on and freestanding pieces come off without trace, which protects your deposit."
+        ],
+        "table": {
+          "caption": "Small balcony layouts by depth (wall to railing)",
+          "headers": ["Balcony depth", "Layout that fits", "Seating", "Keep clear"],
+          "rows": [
+            ["90cm", "Clamp-on railing table (about 60 x 40cm) + chairs side by side facing out; planters on the railing only", "2 folding chairs, or 1 chair + planter", "Door swing arc; no freestanding table"],
+            ["120cm", "Two chairs angled in with a 40cm side table between them along the length; rug about 80 x 150cm", "2 people for coffee", "A 60cm-plus path from door to chairs"],
+            ["150cm", "Two chairs + 60 x 60cm table, planter row up to 25cm deep at the railing end", "2 for dining, 3rd folding chair at the end", "75cm passage past the table"],
+            ["180cm+", "Small 2-seat sofa (about 70cm deep) or bistro set facing each other, storage box at one end", "2-3 people", "Door swing plus 75cm walkway"]
+          ]
+        },
+        "tip": "Not sure your furniture fits? Run the numbers in our free <a href=\"/tools/furniture-fit-checker?mode=hallway\" class=\"text-[#8b6f47] font-semibold underline\">Furniture Fit Checker</a> — enter the balcony depth as the room width and the chair depth as the furniture."
+      },
       {
         "id": "rail-tables",
         "title": "1. Install Fold-Down Balcony Railing Tables (Zero Floor Footprint)",
@@ -5808,6 +5831,14 @@ export const ARTICLES: Article[] = [
     {
       "question": "How do I make a small balcony private from neighbors?",
       "answer": "Attach natural bamboo reed screening, outdoor weatherproof canvas curtains, or a row of vertical railing planters with tall ornamental grasses like horsetail reed along perimeter railings."
+    },
+    {
+      "question": "What fits on a balcony that is only 90cm deep?",
+      "answer": "A clamp-on railing table and folding chairs placed side by side facing out. A freestanding table plus chairs facing each other needs about 150cm of depth, so at 90cm keep everything against the railing and leave the door swing completely clear."
+    },
+    {
+      "question": "How deep does a balcony need to be for two chairs and a table?",
+      "answer": "About 120cm works if the chairs sit side by side or angled with a small 40cm side table between them. For chairs facing each other across a table, plan on 150cm or more: roughly 55cm per chair plus the table depth and knee room."
     },
     {
       "question": "Can outdoor rugs stay on an apartment balcony during rain?",
@@ -7657,8 +7688,8 @@ export const ARTICLES: Article[] = [
   {
     "id": "art-30",
     "slug": "small-bedroom-layout-ideas-for-box-rooms",
-    "title": "Small Bedroom Layout Ideas: 10 Space-Smart Floor Plans for Box Rooms (Under 100 Sq Ft)",
-    "excerpt": "Maximize cramped bedrooms and studio sleeping alcoves with 10 floor plans with exact clearances, standard mattress clearances, and smart wardrobe door swings for spaces under 100 sq ft.",
+    "title": "Box Room Ideas UK: Layouts for 2x2m, 2.4m & 2.7m Rooms",
+    "excerpt": "Box room layouts by exact size — 2x2m, 2.4x2.4m and 2.7x3m — with bed sizes, walkway maths, bulkhead tips and wardrobe clearances for UK homes.",
     "category": "Bedroom",
     "roomSlug": "bedroom",
     "style": "Warm Minimalist",
@@ -7670,9 +7701,10 @@ export const ARTICLES: Article[] = [
     "pinterestImage": "https://images.unsplash.com/photo-1540518614846-7ede433c4ef4?auto=format&fit=crop&w=1000&q=1500",
     "author": AUTHORS[0],
     "publishDate": "2026-10-28",
-    "updatedDate": "2026-10-28",
-    "readTime": "9 min read",
+    "updatedDate": "2026-12-29",
+    "readTime": "11 min read",
     "toc": [
+      { "id": "exact-size-layouts", "title": "Exact Box Room Sizes: What Fits" },
       { "id": "corner-vs-centered", "title": "1. Corner-Tucked Bed vs Centered Bed Layout" },
       { "id": "walkway-clearances", "title": "2. Walking Clearances: The 60 cm Perimeter Rule" },
       { "id": "wardrobe-door-clearances", "title": "3. Wardrobe Clearance: Sliding vs Hinged Doors" },
@@ -7682,8 +7714,29 @@ export const ARTICLES: Article[] = [
     ],
     "content": {
       "intro": "Arranging a small bedroom or box room under 100 square feet (9.3 sq metres) requires balancing millimeter-level clearances with daily psychological calm. Pushing an oversized bed frame into a cramped room can block radiator convection, trap wardrobe doors shut, and turn routine morning dressing into an obstacle course.",
-      "quickAnswer": "For box rooms under 2.5m x 2.7m, prioritize a small double bed (120 cm x 190 cm) or tuck a standard double into a well-insulated corner to preserve a continuous 75 cm dressing walkway. Replace hinged wardrobes with sliding panels to save 80 cm of floor swing clearance.",
+      "quickAnswer": "In a 2x2m box room, a single bed (90x190cm) leaves a 110cm side zone for a desk; a small double (120x190cm) leaves 80cm and works for guests. At 2.4x2.4m a standard double (135x190cm) tucked in a corner leaves 105cm beside it. At 2.7x3m the double can sit centred with about 67cm each side. Sliding wardrobe doors save the 80cm swing hinged doors need.",
       "sections": [
+        {
+          "id": "exact-size-layouts",
+          "title": "Exact Box Room Sizes: What Fits in 2x2m, 2.4m and 2.7m Rooms",
+          "paragraphs": [
+            "UK box rooms are usually the smallest bedroom, often over the stairs with a bulkhead in one corner. The table below is worked out from standard UK mattress sizes — single 90x190cm, small double 120x190cm, double 135x190cm — with the bed tucked into a corner unless stated. These are dimensioned planning layouts, not hands-on tests: measure your room including skirting, radiators and the bulkhead before ordering.",
+            "Bulkhead tip: the boxed-in stair slope is dead floor space for a bed, but it can carry a desk top, drawers or the head of the bed if the height allows. Never block a window or radiator with the bed, and check the bulkhead height where pillows would go.",
+            "One legal note for landlords: in England, a licensed HMO sleeping room for one adult must be at least 6.51 square metres, so a 2x2m room (4 square metres) cannot be let as an HMO bedroom. Rules vary by council and licence — check locally. For your own home it is a space-planning question, not a legal one."
+          ],
+          "table": {
+            "caption": "Box room layouts by exact size (bed in corner unless stated)",
+            "headers": ["Room size", "Bed that fits", "Walkway maths", "Wardrobe / desk verdict"],
+            "rows": [
+              ["2.0 x 2.0m (4m\u00b2)", "Single 90x190cm, or small double 120x190cm for guests", "Single leaves 110cm side zone; small double leaves 80cm; only 10cm at the foot", "Desk 100x45cm opposite a single leaves about 65cm passage; wardrobe only as a 60cm-deep unit at the head end"],
+              ["2.0 x 2.4m (4.8m\u00b2)", "Small double 120x190cm", "80cm beside the bed, 50cm at the foot", "Sliding wardrobe along the foot wall if door swing allows; slim 45cm desk in the side zone"],
+              ["2.4 x 2.4m (5.8m\u00b2)", "Standard double 135x190cm in a corner", "105cm beside the bed, 50cm at the foot; centred leaves about 52cm each side — too tight", "100cm-wide sliding wardrobe fits the side zone; hinged doors need 80cm-plus swing"],
+              ["2.4 x 2.7m (6.5m\u00b2)", "Standard double 135x190cm", "105cm beside the bed, 80cm at the foot", "Wardrobe plus a 45cm-deep desk both fit; keep 75cm dressing walkway"],
+              ["2.7 x 3.0m (8.1m\u00b2)", "Double centred, or king 150x200cm in a corner", "Centred double leaves about 67cm each side; corner king leaves 120cm on one side", "Two bedside tables fit with a centred double; full wardrobe wall possible"]
+            ]
+          },
+          "tip": "Check your exact room in our free <a href=\"/tools/furniture-fit-checker?mode=bedroom\" class=\"text-[#8b6f47] font-semibold underline\">Furniture Fit Checker (bedroom mode)</a> — it shows the walkway left beside the bed and the widest bed that still leaves 75cm."
+        },
         {
           "id": "corner-vs-centered",
           "title": "1. Corner-Tucked Bed vs Centered Bed Layout",
@@ -7783,6 +7836,14 @@ export const ARTICLES: Article[] = [
       {
         "question": "What is the ideal height for a floating nightstand?",
         "answer": "The top surface of a floating nightstand should align precisely with the top of the mattress or sit up to 2 cm lower (typically 55 cm to 65 cm from the floor). This allows natural reach without bumping your elbow while reclining."
+      },
+      {
+        "question": "What bed fits in a 2x2m box room?",
+        "answer": "A single bed (90x190cm) is the comfortable choice and leaves a 110cm side zone that can take a desk. A small double (120x190cm) fits for guests and leaves 80cm beside it, but only about 10cm at the foot, so the door position matters."
+      },
+      {
+        "question": "How do you use the bulkhead in a box room?",
+        "answer": "Treat the stair bulkhead as built-in furniture: put a desk top, drawers or storage boxes on it, or run the head of the bed over it if the height allows. Measure the bulkhead height first and keep radiators and windows unblocked."
       },
       {
         "question": "How can I fit a desk into a small bedroom without crowding?",

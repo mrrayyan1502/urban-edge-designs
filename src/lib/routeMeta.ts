@@ -24,7 +24,11 @@ export const SEO_OVERRIDES: Record<string, { title: string; description: string 
   },
   "/ideas/small-balcony-ideas": {
     title: "Small Balcony Ideas: 6 Renter-Friendly Layouts, No Drilling",
-    description: "6 small balcony ideas for renters: fold-down railing tables, vertical planters, privacy screens and seating that fits a 3x6 ft balcony."
+    description: "6 small balcony ideas by depth (90/120/150cm): renter-friendly, no-drill layouts, railing tables, privacy screens and seating that fits."
+  },
+  "/ideas/small-bedroom-layout-ideas-for-box-rooms": {
+    title: "Box Room Ideas UK: Layouts for 2x2m, 2.4m & 2.7m Rooms",
+    description: "Box room layouts by exact size: 2x2m, 2.4x2.4m and 2.7x3m plans with bed sizes, walkway maths, bulkhead tips and wardrobe clearances."
   },
   "/ideas/small-living-room-ideas": {
     title: "Small Living Room Ideas: Layouts for 10m\u00b2 & Narrow Rooms",
