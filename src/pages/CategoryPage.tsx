@@ -52,8 +52,9 @@ export default function CategoryPage() {
     (r) => r.roomType.toLowerCase().includes(category.name.toLowerCase()) || r.slug.includes(category.slug)
   );
 
+  return (
+    <div className="bg-[#f8f5ee] font-sans text-[#171611] min-h-screen">
       {/* Schema is emitted once by routeMeta during prerender (single source). */}
-      )}
       {/* Breadcrumb Bar */}
       <div className="bg-[#ebe3d5]/50 border-b border-[#ebe3d5] py-3 text-xs text-[#171611]/60 font-sans">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-2">
