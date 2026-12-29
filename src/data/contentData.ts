@@ -426,7 +426,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80",
         description: "Slim armrests and raised tapered legs engineered for compact living rooms.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=compact+2+seater+sofa&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=compact+2+seater+sofa&tag=urbanedgede0a-21",
         tier: "Featured"
       },
       {
@@ -437,7 +437,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=600&q=80",
         description: "Tuck the smaller table away when entertaining or pull out for drinks.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=nesting+coffee+tables&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=nesting+coffee+tables&tag=urbanedgede0a-21",
         tier: "Featured"
       },
       {
@@ -448,7 +448,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=600&q=80",
         description: "Natural fibers add tactile warmth without visual clutter.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=natural+area+rug&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=natural+area+rug&tag=urbanedgede0a-21",
         tier: "Featured"
       },
       {
@@ -459,7 +459,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80",
         description: "Frees up table surfaces by arching light directly over the sofa corner.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=slim+arch+floor+lamp&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=slim+arch+floor+lamp&tag=urbanedgede0a-21",
         tier: "Featured"
       }
     ],
@@ -472,7 +472,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=600&q=80",
         description: "Budget-friendly alternative with clean lines and stain-resistant fabric.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=compact+2+seater+sofa&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=compact+2+seater+sofa&tag=urbanedgede0a-21",
         tier: "Budget"
       },
       {
@@ -483,7 +483,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1532372576444-dda954194ad0?auto=format&fit=crop&w=600&q=80",
         description: "Lighter weight veneer tables perfect for rental flats.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=stacking+coffee+tables&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=stacking+coffee+tables&tag=urbanedgede0a-21",
         tier: "Budget"
       }
     ]
@@ -516,7 +516,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80",
         description: "Lift-up storage creates useful hidden space for bedding, seasonal clothing and luggage.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=ottoman+storage+bed&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=ottoman+storage+bed&tag=urbanedgede0a-21",
         tier: "Featured"
       },
       {
@@ -527,7 +527,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=600&q=80",
         description: "Zero floor contact makes small bedroom floors appear continuous.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=floating+bedside+shelf&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=floating+bedside+shelf&tag=urbanedgede0a-21",
         tier: "Featured"
       }
     ],
@@ -540,7 +540,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80",
         description: "Dust-proof zippered containers with reinforced handles.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=underbed+storage+bins&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=underbed+storage+bins&tag=urbanedgede0a-21",
         tier: "Budget"
       }
     ]
@@ -573,7 +573,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80",
         description: "Grounded seating height emphasizes room ceiling height.",
-        affiliateUrl: "https://www.amazon.co.uk/s?k=low+profile+sofa&tag=urbanedge0c-20",
+        affiliateUrl: "https://www.amazon.co.uk/s?k=low+profile+sofa&tag=urbanedgede0a-21",
         tier: "Featured"
       }
     ],
@@ -661,10 +661,28 @@ export const ARTICLES: Article[] = [
         "tip": "Designer Rule: Aim for at least 15 cm of clearance underneath your main sofa to allow natural day lighting to flow freely underneath.",
         "recommendedProducts": [
           {
-            "name": "Compact 2-Seater Bouclé Sofa with Tapered Oak Legs",
-            "description": "Slim profile with 18cm elevated clearance, high-resilience foam, and stain-resistant neutral bouclé upholstery.",
-            "price": "£349.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=compact+2+seater+sofa+legs&tag=urbanedge0c-20"
+            "name": "VASAGLE Side Tables, set of 2 (LET272B01)",
+            "description": "Each 38.5W x 30D x 50H cm. Fits the 40cm gap beside a sofa and can replace a coffee table.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B08VW6TQJ1/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "VASAGLE Round Side Table with Basket (LET223W10)",
+            "description": "45cm diameter x 50H cm, basket 39.6cm. Round edge does not catch in a tight walkway.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0BBTD77GX/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "ModernLuxe Nesting Coffee Tables",
+            "description": "Large 70cm diameter x 48H cm, small 50cm x 43.5H cm. The small table tucks under the large one.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0CH9RDNN9/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "HOMCOM Floating TV Unit 120cm",
+            "description": "120W x 24D x 16H cm, about half the depth of a floor unit. Wall-mounted, so renters should ask the landlord first.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0FT3QGQ4F/?tag=urbanedgede0a-21"
           }
         ]
       },
@@ -748,8 +766,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 2 Round Nesting Oak & Metal Coffee Tables",
             "description": "Curved corner-free silhouette with solid oak veneer top and slender matte black powder-coated steel base.",
-            "price": "£119.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=round+nesting+coffee+tables+oak&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=round+nesting+coffee+tables+oak&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -953,8 +971,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "King Size Gas Lift Ottoman Storage Bed in Warm Linen",
             "description": "End-opening hydraulic bed frame with deep under-bed storage compartment and cushioned channel-tufted headboard.",
-            "price": "£299.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=gas+lift+ottoman+storage+bed+linen&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=gas+lift+ottoman+storage+bed+linen&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -986,8 +1004,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 2 Solid Oak Floating Bedside Tables with Drawer",
             "description": "Sleek wall-mounted bedside shelf with hidden soft-close drawer and integrated rear cable management groove.",
-            "price": "£79.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=floating+bedside+table+drawer+oak&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=floating+bedside+table+drawer+oak&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -1049,8 +1067,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Pack of 50 Ultra-Slim Non-Slip Velvet Clothes Hangers",
             "description": "Space-saving 360-degree swivel hook velvet hangers that prevent shoulder bumps and double closet density.",
-            "price": "£24.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=velvet+hangers+pack+50+slim&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=velvet+hangers+pack+50+slim&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -1233,8 +1251,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Freestanding Slatted Solid Wood Room Divider Screen (3-Panel)",
             "description": "Lightweight natural pine folding slat screen providing elegant visual privacy between bedroom and living zones.",
-            "price": "£89.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=wooden+slat+room+divider+screen+freestanding&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=wooden+slat+room+divider+screen+freestanding&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -1296,8 +1314,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Rolling Kitchen Island Cart with Solid Wood Countertop",
             "description": "Compact kitchen prep trolley with towel rail, lockable wheels, cutlery drawer, and 2 open slatted storage shelves.",
-            "price": "£94.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=rolling+kitchen+island+wood+countertop+compact&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=rolling+kitchen+island+wood+countertop+compact&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -1459,8 +1477,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Over-the-Sink Solid Bamboo Cutting Board with Collapsible Colander",
             "description": "Heavy-duty kitchen prep board that spans over standard sink basins with non-slip silicone feet and food-grade strainer.",
-            "price": "£29.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=over+the+sink+cutting+board+colander&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=over+the+sink+cutting+board+colander&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -1490,8 +1508,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Wall-Mounted Stainless Steel Kitchen Rail with 10 S-Hooks",
             "description": "Heavy-duty rustproof utensil hanging rail designed for tile backsplashes with both adhesive and screw mount options.",
-            "price": "£16.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=kitchen+wall+rail+s+hooks+stainless&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=kitchen+wall+rail+s+hooks+stainless&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -1544,8 +1562,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Under Cabinet Ultra-Thin Rechargeable Motion Sensor LED Lights",
             "description": "Magnetic wireless under-cupboard lighting bars with dimmable warm white illumination and USB-C fast charging.",
-            "price": "£27.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=under+cabinet+motion+sensor+led+lights+warm+white&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=under+cabinet+motion+sensor+led+lights+warm+white&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -1716,8 +1734,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Compact Wall-Hung Modern Vanity Unit with Ceramic Basin",
             "description": "Space-saving 50cm floating bathroom vanity in matte sand oak with soft-close deep storage drawer.",
-            "price": "£169.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=wall+hung+vanity+unit+basin+50cm&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=wall+hung+vanity+unit+basin+50cm&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -1808,8 +1826,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Anti-Fog Backlit Round LED Bathroom Mirror (60cm)",
             "description": "Dimmable touch-sensor LED mirror with integrated demister heating pad and IP44 waterproof certification.",
-            "price": "£84.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=backlit+led+bathroom+mirror+round+demister&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=backlit+led+bathroom+mirror+round+demister&tag=urbanedgede0a-21"
           }
         ]
       }
@@ -1949,8 +1967,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Twin-Slot Adjustable Wall-Mounted Metal Shelving System",
             "description": "Heavy-duty white powder-coated uprights and steel brackets for custom floor-to-ceiling modular shelving.",
-            "price": "£42.50",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=twin+slot+shelving+system+white&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=twin+slot+shelving+system+white&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -2138,8 +2156,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Large Framed Neutral Textured Abstract Canvas (70x100cm)",
             "description": "Hand-textured plaster effect canvas art in light oatmeal and cream with natural wood floater frame.",
-            "price": "£69.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=large+framed+neutral+abstract+canvas+textured&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=large+framed+neutral+abstract+canvas+textured&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -2184,8 +2202,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Japanese Wabi-Sabi Paper Lantern Pendant Light Shade (50cm)",
             "description": "Handmade ribbed rice paper ceiling lamp shade casting soft, warm ambient glow in contemporary living rooms.",
-            "price": "£32.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=japanese+paper+pendant+light+shade+wabi+sabi&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=japanese+paper+pendant+light+shade+wabi+sabi&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -2366,8 +2384,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 2 Plug-in Dimmable Brass Wall Sconces with Linen Shades",
             "description": "Elegant adjustable wall reading lights with clear cords, inline dimmer switches, and warm linen fabric shades.",
-            "price": "£52.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=plug+in+wall+sconces+dimmable+bedside+brass&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=plug+in+wall+sconces+dimmable+bedside+brass&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -2576,8 +2594,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Reversible Compact L-Shaped Sectional Sofa with Storage Chaise",
             "description": "Space-saving 195cm fabric corner sofa with movable ottoman chaise and hidden storage compartment.",
-            "price": "£389.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=compact+corner+sofa+bed+storage+chaise&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=compact+corner+sofa+bed+storage+chaise&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -2774,8 +2792,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Floating Wall-Mounted TV Console with Slatted Doors (120cm)",
             "description": "Slim 28cm deep media cabinet in light oak with cord management holes and push-to-open slatted doors.",
-            "price": "£119.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=floating+tv+unit+wall+mounted+slatted+oak&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=floating+tv+unit+wall+mounted+slatted+oak&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -2803,8 +2821,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Paintable Self-Adhesive Wall Cable Trunking Kit",
             "description": "Slim half-round PVC cable raceways designed to be painted over with emulsion to hide hanging TV cords seamlessly.",
-            "price": "£14.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=paintable+cable+trunking+tv+wall&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=paintable+cable+trunking+tv+wall&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -2987,8 +3005,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Wall-Mounted Drop-Leaf Fold-Down Laptop Table",
             "description": "Sturdy floating wall desk in white and natural wood with heavy-duty triangular steel support brackets.",
-            "price": "£49.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+drop+leaf+table+desk+floating&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+drop+leaf+table+desk+floating&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -3169,8 +3187,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Modular Slim White Bedroom Storage Tower with Drawers",
             "description": "Narrow 40cm wardrobe column with adjustable shelves and smooth pull-out drawers for over-bed configurations.",
-            "price": "£89.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=slim+wardrobe+storage+tower+white+narrow&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=slim+wardrobe+storage+tower+white+narrow&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -3336,8 +3354,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 2 Expandable Kitchen Cupboard Shelf Risers",
             "description": "Sturdy white metal and natural wood shelf organizers that expand to fit any internal cabinet width.",
-            "price": "£18.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=expandable+kitchen+cupboard+shelf+riser+metal&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=expandable+kitchen+cupboard+shelf+riser+metal&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -3376,8 +3394,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Adjustable 8-Tier Heavy Duty Pan and Pot Organizer Rack",
             "description": "Versatile cookware storage rack with adjustable shelf tiers that fit skillets, woks, and Dutch ovens without scratching.",
-            "price": "£23.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=adjustable+pan+organizer+rack+8+tier&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=adjustable+pan+organizer+rack+8+tier&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -3582,8 +3600,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 2 Heavy Duty Solid Oak Floating Kitchen Shelves (80cm)",
             "description": "Waterproof lacquered solid oak kitchen shelves with concealed heavy-duty steel rods holding up to 25kg each.",
-            "price": "£44.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=solid+oak+floating+shelves+kitchen+heavy+duty&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=solid+oak+floating+shelves+kitchen+heavy+duty&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -3751,8 +3769,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Peel and Stick Subway Backsplash Tiles (10-Sheet Pack)",
             "description": "Thick 3D epoxy self-adhesive backsplash tiles with realistic white subway finish, oil-proof and waterproof for rental kitchens.",
-            "price": "£26.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=peel+and+stick+subway+tiles+backsplash+kitchen&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=peel+and+stick+subway+tiles+backsplash+kitchen&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -3791,8 +3809,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Mid-Century Modern Plug-In Wall Sconce with Fabric Cord",
             "description": "Matte brass adjustable swing-arm wall reading light with rotary switch and 1.8m braided fabric power cable.",
-            "price": "£36.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=plug+in+wall+sconce+brass+fabric+cord&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=plug+in+wall+sconce+brass+fabric+cord&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -3983,10 +4001,28 @@ export const ARTICLES: Article[] = [
         ],
         "recommendedProducts": [
           {
-            "name": "Folding Bamboo Drop-Leaf Table with Storage Drawers",
-            "description": "Compact gateleg convertible table that operates as a narrow console and unfolds into a full dining table.",
-            "price": "£139.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=bamboo+drop+leaf+table+folding+dining+storage&tag=urbanedge0c-20"
+            "name": "HOMCOM Drop-Leaf Dining Table on Wheels",
+            "description": "Open 120 x 60cm, folded 37 x 60cm, H 76.5cm. Stands in a studio corner and seats 4-6 when open.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0C6T3C1H4/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "SONGMICS Storage Ottoman LSF200W51",
+            "description": "41W x 31D x 31H cm. Seat, storage and footrest in one; 31cm depth keeps walkways clear.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0CVVWTTDP/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "Vida Designs 2-Door Shoe Cabinet",
+            "description": "60W x 24D x 80H cm. The 24cm depth leaves about 76cm of passage in a 100cm hallway.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B07JYZK6S2/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "HOMCOM Narrow Shoe Cabinet, 3 flip drawers",
+            "description": "70W x 23.5D x 122H cm. More shoe storage in the same slim depth by using height.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0CF55N8JF/?tag=urbanedgede0a-21"
           }
         ]
       },
@@ -4170,8 +4206,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 4 Foldable Fabric Storage Cubes with Lids",
             "description": "Structured neutral linen storage boxes designed to fit standard shelving units and conceal everyday clutter.",
-            "price": "£28.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=fabric+storage+cubes+lids+neutral&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=fabric+storage+cubes+lids+neutral&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -4233,8 +4269,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Round Upholstered Storage Ottoman Footstool",
             "description": "Fluted neutral cream bouclé footstool with removable padded lid revealing 45L internal storage space.",
-            "price": "£59.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=storage+ottoman+boucle+cream&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=storage+ottoman+boucle+cream&tag=urbanedgede0a-21"
           }
         ]
       }
@@ -4376,8 +4412,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Slim Aluminum Mirrored Bathroom Cabinet with LED Light",
             "description": "Waterproof IP44 wall-mounted cabinet with double-sided mirror doors, adjustable glass shelves, and internal shaver socket.",
-            "price": "£139.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=slim+mirrored+bathroom+cabinet+led&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=slim+mirrored+bathroom+cabinet+led&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -4430,8 +4466,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 2 Moisture-Resistant Solid Oak Floating Shelves",
             "description": "Treated water-resistant natural oak floating shelves with concealed mounting brackets for bathroom walls.",
-            "price": "£36.50",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=oak+floating+shelves+bathroom+moisture&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=oak+floating+shelves+bathroom+moisture&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -4611,10 +4647,34 @@ export const ARTICLES: Article[] = [
         ],
         "recommendedProducts": [
           {
-            "name": "Minimalist Slim Writing Desk with Storage Drawer",
-            "description": "Sleek 100 x 48 cm oak veneer computer desk with solid wood legs and concealed cable pass-through.",
-            "price": "£109.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=slim+writing+desk+drawers+compact&tag=urbanedge0c-20"
+            "name": "Dripex Compact Folding Desk",
+            "description": "Top 80 x 45cm, H 74cm. Fits beside a bed or in an alcove and folds away with no assembly.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B07N8TCLW6/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "HOMIDEC Writing Desk 80 x 50cm",
+            "description": "80 x 50 x 75cm. A 50cm depth still fits a laptop and notebook comfortably.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B08P1WMMDX/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "Harbour Housewares Wooden Computer Desk",
+            "description": "80W x 50D x 73.5H cm. Same compact footprint with a wooden finish.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0BTZ1SDM5/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "HOMCOM Compact Computer Desk with Drawer",
+            "description": "100W x 45D x 73.9H cm. Wider for two screens while staying only 45cm deep.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B08L8YQMZS/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "One For All Dual Monitor Arm DM7210",
+            "description": "For 13-35 inch screens, VESA 75/100mm, up to 9kg per screen. Frees the desk surface a stand would take.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0CZGXPBL6/?tag=urbanedgede0a-21"
           }
         ]
       },
@@ -4687,8 +4747,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Mid-Back Fabric Ergonomic Task Chair with Flip-Up Arms",
             "description": "Comfortable padded swivel office chair with lumbar curve and space-saving fold-away armrests in soft grey.",
-            "price": "£89.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=compact+ergonomic+office+chair+fabric&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=compact+ergonomic+office+chair+fabric&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -4890,8 +4950,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Round Tempered Glass & Oak Base Coffee Table",
             "description": "Light-reflecting 80cm round glass coffee table with sculptural light oak base that keeps floor sightlines open.",
-            "price": "£129.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=glass+round+coffee+table+oak+legs&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=glass+round+coffee+table+oak+legs&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -4907,8 +4967,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Hydraulic Lift-Top Coffee Table with Hidden Storage",
             "description": "Multi-functional modern coffee table with smooth gas-strut mechanism that raises surface to 62cm dining/work height.",
-            "price": "£89.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=lift+top+coffee+table+hidden+storage&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=lift+top+coffee+table+hidden+storage&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5074,8 +5134,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Slim 3-Tier Tilt-Out Shoe Storage Cabinet (19cm Deep)",
             "description": "Ultra-narrow wall-anchored shoe organizer with drop-down doors, holding up to 12 pairs in modern matte cream finish.",
-            "price": "£79.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=slim+tilt+out+shoe+cabinet+narrow+hallway&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=slim+tilt+out+shoe+cabinet+narrow+hallway&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5129,8 +5189,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Wall-Mounted Floating Hallway Console with Drawer",
             "description": "Natural oak floating entryway shelf with push-to-open drawer and cord pass-through for charging docks.",
-            "price": "£54.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=floating+hallway+console+table+drawer&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=floating+hallway+console+table+drawer&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5373,8 +5433,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Scandinavian Round Oak Pedestal Dining Table (90cm)",
             "description": "Fluted solid oak central pedestal base with beveled round top, comfortably seating up to 4 people in tight spaces.",
-            "price": "£189.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=round+pedestal+dining+table+90cm+oak&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=round+pedestal+dining+table+90cm+oak&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5404,8 +5464,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Solid Bamboo Folding Drop-Leaf Dining Table with Storage",
             "description": "Multi-functional gateleg table that folds from a slim 30cm console into a 140cm 6-person dining table with center storage drawers.",
-            "price": "£149.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=folding+drop+leaf+dining+table+storage&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=folding+drop+leaf+dining+table+storage&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5491,8 +5551,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 2 Scandinavian Curved Bentwood Dining Chairs",
             "description": "Slender solid oak frame with curved supportive backrest and compact footprint designed to slide flush under tables.",
-            "price": "£119.00",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=scandinavian+bentwood+dining+chairs+oak&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=scandinavian+bentwood+dining+chairs+oak&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5704,10 +5764,34 @@ export const ARTICLES: Article[] = [
         "imageAlt": "Fold-down railing table mounted on an urban apartment balcony",
         "recommendedProducts": [
           {
-            "name": "Hanging Balcony Railing Folding Table in Solid Acacia Wood",
-            "description": "Space-saving adjustable balcony table that clamps securely onto railings, folding flat when not in use.",
-            "price": "£54.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=balcony+railing+hanging+table+folding+acacia&tag=urbanedge0c-20"
+            "name": "Garden Pride Hanging Balcony Planter, 60cm trough",
+            "description": "60cm trough with railing hooks. Hangs on the railing so it uses no floor space and needs no drilling.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B01BDW3N5C/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "MOKANI Outdoor Rug, reversible 120 x 180cm",
+            "description": "120 x 180cm. Covers the width of a 1.2m-deep balcony; foldable plastic weave copes with rain.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0CQ2BW6Q1/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "GardenersDream Rattan Fence Screening, 1m x 10m",
+            "description": "1m x 10m roll, cut to size. Cable-tie it to the railing for privacy without drilling.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B07YPYV18K/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "Portal Folding Camping Table",
+            "description": "Top 90 x 53cm, height adjustable 45-69.9cm. Folds flat against the wall after use.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B09NBX5H59/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "Qikam Expandable Ivy Trellis Panel",
+            "description": "Expands from 20 x 40cm to 200 x 40cm. One panel screens part of a railing and stores in a drawer.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0D3QDLKHF/?tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5752,8 +5836,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Weatherproof Outdoor Geometric Flatweave Rug (120x180cm)",
             "description": "Water-resistant, reversible outdoor patio and balcony runner rug in neutral oat and cream.",
-            "price": "£32.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=outdoor+rug+weatherproof+balcony+neutral&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=outdoor+rug+weatherproof+balcony+neutral&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5951,8 +6035,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Set of 3 Glass Laundry Detergent Canisters with Bamboo Lids",
             "description": "Aesthetic 2L glass storage jars with measuring scoops for laundry pods, scent boosters, and baking soda.",
-            "price": "£22.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=glass+laundry+detergent+jars+bamboo+lids&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=glass+laundry+detergent+jars+bamboo+lids&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -5982,8 +6066,8 @@ export const ARTICLES: Article[] = [
           {
             "name": "Wall-Mounted Accordion Retractable Clothes Drying Rack",
             "description": "Heavy-duty stainless steel folding laundry drying rack holding up to 25kg of wet clothes.",
-            "price": "£34.99",
-            "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+retractable+clothes+drying+rack&tag=urbanedge0c-20"
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+retractable+clothes+drying+rack&tag=urbanedgede0a-21"
           }
         ]
       },
@@ -6138,14 +6222,14 @@ export const ARTICLES: Article[] = [
             {
               "name": "Modular 4-Tier Open Cube Bookcase",
               "description": "Double-sided storage shelving in neutral oak finish, perfect for studio zoning.",
-              "price": "£89.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=cube+bookcase+divider+storage&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=cube+bookcase+divider+storage&tag=urbanedgede0a-21"
             },
             {
               "name": "Foldable Canvas Storage Baskets (Set of 4)",
               "description": "Textured linen storage bins designed to fit standard 33x33cm shelving cubbies.",
-              "price": "£24.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=cube+storage+baskets+fabric+neutral&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=cube+storage+baskets+fabric+neutral&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6168,8 +6252,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Industrial Open Wardrobe Rack with Drawers",
               "description": "Heavy-duty steel frame with bottom storage chest and dual hanging bars.",
-              "price": "£119.00",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=open+wardrobe+rack+with+drawers+divider&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=open+wardrobe+rack+with+drawers+divider&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6192,8 +6276,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Adjustable Wooden Tension Room Divider Poles",
               "description": "No-drill ceiling-to-floor timber partition posts for custom slatted screen builds.",
-              "price": "£139.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=tension+pole+room+divider+timber&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=tension+pole+room+divider+timber&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6216,8 +6300,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Ceiling Mounted Curtain Track Kit (3 Metres)",
               "description": "Slimline silent-gliding aluminium ceiling rail suitable for bay windows and room dividers.",
-              "price": "£32.50",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=ceiling+track+room+divider+curtain&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=ceiling+track+room+divider+curtain&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6240,8 +6324,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Heavy-Duty Lockable Castor Wheels (Set of 4)",
               "description": "Smooth 360-degree swivel rubber wheels with individual foot brake locks.",
-              "price": "£16.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=heavy+duty+lockable+castor+wheels&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=heavy+duty+lockable+castor+wheels&tag=urbanedgede0a-21"
             }
           ]
         }
@@ -6340,8 +6424,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Mobile Kitchen Trolley Cart with Solid Wood Top",
               "description": "Compact utility kitchen island with storage drawer, slatted shelves, and lockable wheels.",
-              "price": "£69.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=slim+kitchen+island+cart+wheels+wood&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=slim+kitchen+island+cart+wheels+wood&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6364,8 +6448,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Drop-Leaf Folding Kitchen Island Table with Storage",
               "description": "Multi-functional dining and prep island with folding drop leaf and internal cupboard.",
-              "price": "£129.00",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=drop+leaf+kitchen+island+table&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=drop+leaf+kitchen+island+table&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6388,8 +6472,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Heavy Duty Wall Mounted Folding Brackets (Pair)",
               "description": "Stainless steel spring-activated folding brackets rated for 100kg load capacity.",
-              "price": "£18.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+folding+table+brackets+heavy+duty&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+folding+table+brackets+heavy+duty&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6412,8 +6496,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Narrow High Top Bar Table with Footrest",
               "description": "Industrial style breakfast bar console table in rustic brown and black metal.",
-              "price": "£75.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=narrow+counter+height+bar+table+kitchen&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=narrow+counter+height+bar+table+kitchen&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6436,8 +6520,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "Over-The-Sink Acacia Cutting Board with Colander",
               "description": "Extra large wooden chopping block with built-in extendable strainer basket.",
-              "price": "£29.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=over+the+sink+cutting+board+colander&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=over+the+sink+cutting+board+colander&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6460,8 +6544,8 @@ export const ARTICLES: Article[] = [
             {
               "name": "5-Tier Kitchen Baker's Rack Microwave Stand",
               "description": "Multi-tier kitchen storage organiser with 10 S-hooks and sturdy metal frame.",
-              "price": "£84.99",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=kitchen+bakers+rack+microwave+stand+wood&tag=urbanedge0c-20"
+              "price": "",
+              "amazonUrl": "https://www.amazon.co.uk/s?k=kitchen+bakers+rack+microwave+stand+wood&tag=urbanedgede0a-21"
             }
           ]
         }
@@ -6579,7 +6663,7 @@ export const ARTICLES: Article[] = [
               "name": "Slim TV Media Unit (30–40 cm deep)",
               "description": "Low-depth TV stands that keep the walkway clear in narrow living rooms. Compare listed depth before buying.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=slim+tv+unit+narrow+depth&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=slim+tv+unit+narrow+depth&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6600,7 +6684,7 @@ export const ARTICLES: Article[] = [
               "name": "Drop-Leaf Dining Table for Small Spaces",
               "description": "Folding-leaf tables that sit slim against a wall and open for guests. Check the folded and open depths in the listing.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=drop+leaf+dining+table+small&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=drop+leaf+dining+table+small&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6627,7 +6711,7 @@ export const ARTICLES: Article[] = [
               "name": "Plug-In Pendant Light",
               "description": "Pendants with a plug and long cable, useful for lighting a dining zone without rewiring a rented flat.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=plug+in+pendant+light&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=plug+in+pendant+light&tag=urbanedgede0a-21"
             }
           ]
         }
@@ -6746,7 +6830,7 @@ export const ARTICLES: Article[] = [
               "name": "Floating Bedside Table with Drawer",
               "description": "Wall-mounted bedside units with a small drawer for chargers and glasses. Check the listed depth and load rating.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=floating+bedside+table+drawer&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=floating+bedside+table+drawer&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6763,7 +6847,7 @@ export const ARTICLES: Article[] = [
               "name": "Stud and Cable Detector",
               "description": "Handheld detectors that help locate studs and live cables before drilling into a wall.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=stud+cable+detector&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=stud+cable+detector&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -6779,7 +6863,7 @@ export const ARTICLES: Article[] = [
               "name": "Clip-On Bedside Shelf",
               "description": "Bed-attached shelves that hold a phone, book or glass without any wall fixings.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=clip+on+bedside+shelf&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=clip+on+bedside+shelf&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -8197,25 +8281,25 @@ export const ARTICLES: Article[] = [
               "name": "Solid Wood Dual Drop-Leaf Gateleg Table with 6 Drawers",
               "description": "The gold standard small-flat dining table. Expands from a 26 cm console up to 152 cm six-seater table with 6 built-in storage drawers.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=drop+leaf+dining+table+with+drawers&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=drop+leaf+dining+table+with+drawers&tag=urbanedgede0a-21"
             },
             {
               "name": "Nordic Minimalist Round Drop-Leaf Folding Table (90 cm)",
               "description": "Curved edge design prevents hip bumps in tight hallways. Folds down flat against the wall as a demi-lune breakfast console.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=round+drop+leaf+dining+table&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=round+drop+leaf+dining+table&tag=urbanedgede0a-21"
             },
             {
               "name": "Wall-Mounted Drop-Leaf Floating Dining & Laptop Desk",
               "description": "Zero floor footprint. Mounts directly to masonry or timber studs and folds flat to 4 cm depth when closed.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+drop+leaf+table&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+drop+leaf+table&tag=urbanedgede0a-21"
             },
             {
               "name": "Extendable Dining Table with 4 Stored Folding Chairs",
               "description": "Mobile rolling kitchen island that conceals 4 folding dining chairs inside its central cabinet chassis.",
               "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=folding+dining+table+with+chair+storage&tag=urbanedge0c-20"
+              "amazonUrl": "https://www.amazon.co.uk/s?k=folding+dining+table+with+chair+storage&tag=urbanedgede0a-21"
             }
           ]
         },
@@ -8351,31 +8435,31 @@ export const ARTICLES: Article[] = [
             "For active shoe collections, the Rolling Wire Under-Bed Shoe Organizer Cart on Rubber Casters (£34) holds 12 pairs of shoes in individual compartments with a raised perimeter lip that prevents footwear from tumbling onto the floor."
           ],
           "recommendedProducts": [
-            {
-              "name": "Heavy-Duty Breathable Fabric Under-Bed Chest with Clear Lid (Set of 2)",
-              "description": "Ultra-slim 15 cm profile fits under low platform bed frames. Reinforced 3-ply handles and clear PVC viewing window.",
-              "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=breathable+under+bed+storage+bags&tag=urbanedge0c-20"
-            },
-            {
-              "name": "Rolling Wooden Under-Bed Drawer Cart on Rubber Casters",
-              "description": "Solid pine front panel with 360-degree silent rubber wheels that protect laminate and wood floors from scratches.",
-              "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=rolling+underbed+storage+drawers&tag=urbanedge0c-20"
-            },
-            {
-              "name": "Rigid Clear Plastic Under-Bed Storage Box with Split-Hinged Lid (55L)",
-              "description": "Heavy-duty transparent container with split lid that allows access without pulling the entire box out from under the bed.",
-              "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=plastic+underbed+storage+box+split+lid&tag=urbanedge0c-20"
-            },
-            {
-              "name": "Under-Bed 16-Pair Shoe Storage Organizer with Adjustable Dividers",
-              "description": "Stiffened side walls with customizable velcro dividers and full dust-proof zipper seal to protect footwear.",
-              "price": "Check current price",
-              "amazonUrl": "https://www.amazon.co.uk/s?k=underbed+shoe+storage+organizer&tag=urbanedge0c-20"
-            }
-          ]
+          {
+            "name": "StorageWorks Underbed Boxes with Lids, 2-pack",
+            "description": "About 60 x 32 x 13cm. Made for roughly 15cm under-bed clearance, the tightest beds.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0922JZYNB/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "Nicecastle Under-Bed Storage with Wheels, 2-pack 48L",
+            "description": "About 78.5 x 44 x 16cm including wheels. We recommend 17cm+ clearance so it slides freely.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0CGZCYBJX/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "Cupic Cupid Under-Bed Containers, 2-pack",
+            "description": "85.1 x 39.9 x 17cm. Long box for clothes and blankets with 18cm+ clearance.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0FD9YB651/?tag=urbanedgede0a-21"
+          },
+          {
+            "name": "SmartStore Bedroller 60L with Wheels",
+            "description": "79.5 x 59 x 17.5cm approx. Rigid plastic with clip lid; best with 20cm+ clearance. Check the listing height before ordering.",
+            "price": "",
+            "amazonUrl": "https://www.amazon.co.uk/dp/B0CP42S295/?tag=urbanedgede0a-21"
+          }
+        ]
         },
         {
           "id": "dust-proofing-ventilation",
