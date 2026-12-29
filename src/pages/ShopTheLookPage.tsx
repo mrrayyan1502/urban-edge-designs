@@ -117,7 +117,7 @@ export default function ShopTheLookPage() {
               <div className="bg-[#ebe3d5]/40 border border-[#ded4c2] rounded-xl p-3 flex items-start gap-2 text-[11px] text-[#171611]/70">
                 <AlertCircle size={14} className="text-[#8b6f47] shrink-0 mt-0.5" />
                 <p>
-                  This page contains affiliate links. If you buy through these links, we may earn a commission at no extra cost to you.
+                  As an Amazon Associate I earn from qualifying purchases. This page contains affiliate links; if you buy through these links, we may earn a commission at no extra cost to you.
                 </p>
               </div>
 

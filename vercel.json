@@ -175,26 +175,6 @@
       "permanent": true
     },
     {
-      "source": "/demos/:path*",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/products/:path*",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/services/:path*",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/pricing",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/cookie-policy",
       "destination": "/privacy-policy",
       "permanent": true
@@ -212,7 +192,11 @@
   ],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/shop-the-look",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/shop-the-look/:slug",
       "destination": "/index.html"
     }
   ],
