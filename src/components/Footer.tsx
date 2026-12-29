@@ -74,7 +74,6 @@ export default function Footer() {
             <ul className="space-y-2.5 text-xs text-[#f8f5ee]/65">
               <li><Link to="/category/storage" className="hover:text-[#c8ad7f]">Storage Solutions</Link></li>
               <li><Link to="/category/decor" className="hover:text-[#c8ad7f]">Decor</Link></li>
-              <li><Link to="/shop-the-look" className="hover:text-[#c8ad7f]">Shop the Look</Link></li>
               <li><Link to="/ideas/small-space-dimensions-guide" className="hover:text-[#c8ad7f] font-semibold text-[#c8ad7f]">50+ Dimensions Guide</Link></li>
               <li><Link to="/ideas/small-living-room-ideas" className="hover:text-[#c8ad7f]">Small Living Room Ideas</Link></li>
             </ul>
@@ -86,13 +85,10 @@ export default function Footer() {
               <li><Link to="/about-us" className="hover:text-[#c8ad7f]">About</Link></li>
               <li><Link to="/contact" className="hover:text-[#c8ad7f]">Contact</Link></li>
               <li><Link to="/privacy-policy" className="hover:text-[#c8ad7f]">Privacy</Link></li>
-              <li><Link to="/cookie-policy" className="hover:text-[#c8ad7f]">Cookies</Link></li>
               <li><Link to="/terms-of-service" className="hover:text-[#c8ad7f]">Terms</Link></li>
               <li><Link to="/affiliate-disclosure" className="hover:text-[#c8ad7f]">Affiliate Disclosure</Link></li>
               <li><Link to="/editorial-policy" className="hover:text-[#c8ad7f]">Editorial Policy</Link></li>
-              <li><Link to="/advertising-policy" className="hover:text-[#c8ad7f]">Advertising Policy</Link></li>
               <li><Link to="/image-credits" className="hover:text-[#c8ad7f]">Image Credits</Link></li>
-              <li><Link to="/content-corrections" className="hover:text-[#c8ad7f]">Content Corrections</Link></li>
               <li><button type="button" onClick={() => window.dispatchEvent(new Event("ued:open-cookie-settings"))} className="hover:text-[#c8ad7f] text-left">Cookie Settings</button></li>
             </ul>
           </div>

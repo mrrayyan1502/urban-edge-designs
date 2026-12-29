@@ -11,9 +11,51 @@ export interface RouteMeta {
 }
 
 const SITE_URL = "https://urban-edge-designs.com";
+// Phase 1 CTR overrides (GSC-driven, 29 Dec 2026): single source for prerender + client.
+// Titles <=60 chars, metas <=155 chars, keyword first, truthful numbers only.
+export const SEO_OVERRIDES: Record<string, { title: string; description: string }> = {
+  "/": {
+    title: "Urban Edge Design: Small Flat Layouts, Storage & Clearances",
+    description: "Small-space interior guides for UK flats and studios: exact measurements, layout plans, storage ideas and furniture sizes that actually fit."
+  },
+  "/category/small-apartments": {
+    title: "Small Apartment Ideas: Layouts, Storage & Space-Saving Tips",
+    description: "Small apartment design ideas that work: zoning, storage walls, drop-leaf tables and clearances for studios and one-bed flats, with exact sizes."
+  },
+  "/ideas/small-balcony-ideas": {
+    title: "Small Balcony Ideas: 6 Renter-Friendly Layouts, No Drilling",
+    description: "6 small balcony ideas for renters: fold-down railing tables, vertical planters, privacy screens and seating that fits a 3x6 ft balcony."
+  },
+  "/ideas/small-living-room-ideas": {
+    title: "Small Living Room Ideas: Layouts for 10m\u00b2 & Narrow Rooms",
+    description: "Small living room ideas with exact sizes: sofa depth, 75cm walkways, rug sizes and layouts that make a 10m\u00b2 room feel bigger."
+  },
+  "/ideas/small-home-office-ideas": {
+    title: "Small Desk Setup Ideas: 45cm vs 60cm Desk Depth Guide",
+    description: "Modern desk setup for a small apartment: right desk depth, alcove layouts, cable hiding and chairs that tuck away. Sizes for 80-110cm nooks."
+  },
+  "/ideas/studio-apartment-layout-ideas": {
+    title: "Studio Apartment Layout Ideas: 5 Floor Plans With Sizes",
+    description: "5 studio apartment layouts with exact clearances: where the bed, sofa, desk and dining table go, and how to zone one room without walls."
+  },
+  "/ideas/small-living-room-layout-ideas": {
+    title: "Small Living Room Layout Ideas: 4 Floor Plans With Sizes",
+    description: "4 small living room layouts compared: floating, corner L-shape, parallel and diagonal, with walkway and TV clearances for each room shape."
+  },
+  "/ideas/small-space-dimensions-guide": {
+    title: "Small-Space Dimensions Guide: 50+ Furniture Clearances",
+    description: "50+ small-space clearances in one table: walkways, sofa gaps, bed space, desk depth and dining push-back, from published standards."
+  }
+};
+
+export function getSeoOverride(path: string) {
+  const cleanPath = path.replace(/\/$/, "") || "/";
+  return SEO_OVERRIDES[cleanPath];
+}
+
 const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
 
-export function getRouteMeta(path: string): RouteMeta {
+function getRouteMetaBase(path: string): RouteMeta {
   const cleanPath = path.replace(/\/$/, "") || "/";
   const canonicalUrl = `${SITE_URL}${cleanPath === "/" ? "/" : cleanPath}`;
 
@@ -113,12 +155,35 @@ export function getRouteMeta(path: string): RouteMeta {
     const slug = cleanPath.replace("/category/", "");
     const category = CATEGORIES.find((c) => c.slug === slug);
     if (category) {
+      const schemas: object[] = [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/` },
+            { "@type": "ListItem", "position": 2, "name": category.name, "item": canonicalUrl }
+          ]
+        }
+      ];
+      const catFaqs = (category as { faqs?: { question: string; answer: string }[] }).faqs;
+      if (catFaqs && catFaqs.length > 0) {
+        schemas.push({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": catFaqs.map((f) => ({
+            "@type": "Question",
+            "name": f.question,
+            "acceptedAnswer": { "@type": "Answer", "text": f.answer }
+          }))
+        });
+      }
       return {
         title: `${category.name} Ideas for Small Spaces | Urban Edge Design`,
         description: category.description,
         canonicalUrl,
         ogImage: category.heroImage || DEFAULT_IMAGE,
-        ogType: "website"
+        ogType: "website",
+        schema: schemas
       };
     }
   }
@@ -169,4 +234,11 @@ export function getRouteMeta(path: string): RouteMeta {
     ogImage: DEFAULT_IMAGE,
     ogType: "website"
   };
+}
+
+export function getRouteMeta(path: string): RouteMeta {
+  const base = getRouteMetaBase(path);
+  const override = getSeoOverride(path);
+  if (!override) return base;
+  return { ...base, title: override.title, description: override.description };
 }

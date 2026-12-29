@@ -385,15 +385,15 @@ export const CATEGORIES = [
 export const AUTHORS = [
   {
     name: "Mr Ash",
-    role: "Founder & Interior Design Researcher",
+    role: "Founder, Urban Edge Design — small-space layout research",
     avatar: "/author-avatar.svg",
-    bio: "Founder & Interior Design Researcher at Urban Edge Designs, focusing on practical small-space living, layout optimization, and functional decor. Each guide is built on published planning guidelines and real spatial clearances."
+    bio: "Founder of Urban Edge Design in London, researching practical small-space living and layout planning. Guides are built on published planning guidelines and spatial clearances, checked against cited standards."
   },
   {
-    name: "Urban Edge Design Product Desk",
-    role: "Furniture & Product Research",
+    name: "Urban Edge Design",
+    role: "Furniture references, compared by listed specs",
     avatar: "/author-avatar.svg",
-    bio: "Our product desk curates space-conscious furniture and decor references by comparing listed dimensions, materials, and small-space suitability."
+    bio: "Furniture references are compared by listed dimensions, materials and small-space suitability. Products are not hands-on tested unless a guide states otherwise with evidence."
   }
 ];
 
@@ -421,7 +421,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p1",
         name: "Compact linen-look 2-seater sofa",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK search",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80",
@@ -432,7 +432,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p2",
         name: "Oak-look nesting coffee tables",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK search",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=600&q=80",
@@ -443,7 +443,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p3",
         name: "Natural-texture area rug",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK search",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=600&q=80",
@@ -454,7 +454,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p4",
         name: "Slim arch floor lamp",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK search",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80",
@@ -467,7 +467,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p5",
         name: "Compact sand-tone 2-seater sofa",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=600&q=80",
@@ -478,7 +478,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p6",
         name: "Round stacking coffee table pair",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK search",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1532372576444-dda954194ad0?auto=format&fit=crop&w=600&q=80",
@@ -511,7 +511,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p7",
         name: "Lift-up storage ottoman bed",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK search",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80",
@@ -522,7 +522,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p8",
         name: "Floating bedside shelf with drawer",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK search",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=600&q=80",
@@ -535,7 +535,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p9",
         name: "Low-profile under-bed storage bins",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80",
@@ -568,7 +568,7 @@ export const SHOP_THE_LOOK_ROOMS: ShopLookRoom[] = [
       {
         id: "p10",
         name: "Low-profile charcoal sofa",
-        brand: "STYLE REFERENCE",
+        brand: "Style reference (generic)",
         retailer: "Amazon UK search",
         price: "Check current price",
         image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80",
@@ -1305,7 +1305,7 @@ export const ARTICLES: Article[] = [
         "id": "layout-floorplans",
         "title": "6. The 5 Proven Studio Layout Archetypes",
         "paragraphs": [
-          "Interior designers rely on five tested spatial templates when planning studio apartments:",
+          "Five spatial templates are commonly used when planning studio apartments:",
           "1. The Linear Studio: Bed, living room, and kitchen aligned along one side; circulation along the other.",
           "2. The Corner Alcove: Bed tucked into a dedicated recess; living space occupies the bright central square.",
           "3. The Central Island: Kitchen/bathroom block in center core; perimeter ring features bedroom and living zones.",
@@ -2484,7 +2484,7 @@ export const ARTICLES: Article[] = [
   {
   "id": "art-9",
   "slug": "small-living-room-layout-ideas",
-  "title": "Small Living Room Layout Ideas: 4 Tested Space Plans",
+  "title": "Small Living Room Layout Ideas: 4 Space Plans With Exact Measurements",
   "excerpt": "Discover four proven floor plans for compact living rooms that balance conversation zones, TV viewing angles, and unobstructed traffic flow.",
   "category": "Living Room",
   "roomSlug": "living-room",
@@ -5606,7 +5606,7 @@ export const ARTICLES: Article[] = [
   {
   "id": "art-23",
   "slug": "small-balcony-ideas",
-  "title": "Small Balcony Ideas (2026): 17 Cozy, Rental-Friendly Layouts & Seating",
+  "title": "Small Balcony Ideas: 6 Rental-Friendly Layouts & Seating",
   "excerpt": "Transform a tiny apartment balcony without drilling. Discover fold-down bistro sets, privacy screens, weatherproof rugs, and vertical planter layouts that fit 3x6 ft spaces.",
   "category": "Small Apartments",
   "roomSlug": "small-apartments",
@@ -6065,8 +6065,8 @@ export const ARTICLES: Article[] = [
     "heroImage": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
     "pinterestImage": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
     "author": AUTHORS[0],
-    "publishDate": "12 October 2026",
-    "updatedDate": "12 October 2026",
+    "publishDate": "2026-10-12",
+    "updatedDate": "2026-10-12",
     "readTime": "9 min read",
     "toc": [
       { "id": "open-cube-bookcase", "title": "1. Backless Open Cube Shelving" },
@@ -6266,8 +6266,8 @@ export const ARTICLES: Article[] = [
     "heroImage": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80",
     "pinterestImage": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80",
     "author": AUTHORS[1],
-    "publishDate": "12 October 2026",
-    "updatedDate": "12 October 2026",
+    "publishDate": "2026-10-12",
+    "updatedDate": "2026-10-12",
     "readTime": "8 min read",
     "toc": [
       { "id": "slim-rolling-butcher-cart", "title": "1. Slim Rolling Butcher Cart on Wheels" },
@@ -6808,7 +6808,7 @@ export const ARTICLES: Article[] = [
   "id": "art-29",
   "slug": "small-space-dimensions-guide",
   "title": "The Small-Space Dimensions Guide: 50+ Layout Clearances & Furniture Sizes for Flats and Studios",
-  "excerpt": "The definitive architectural clearance reference for small spaces. Over 50 field-tested ergonomic measurements, NKBA standards, and furniture dimension tables for apartments, studios, and compact homes.",
+  "excerpt": "The definitive architectural clearance reference for small spaces. Over 50 clearance measurements from published standards (NKBA, Neufert, UK Building Regs), and furniture dimension tables for apartments, studios, and compact homes.",
   "category": "Small Apartments",
   "roomSlug": "small-apartments",
   "style": "Contemporary",
@@ -6869,7 +6869,7 @@ export const ARTICLES: Article[] = [
     }
   ],
   "content": {
-    "intro": "When decorating a compact urban flat, studio apartment, or cottage conversion, guesswork is the fastest route to claustrophobia. A sofa that extends just 10 cm too far into a doorway ruins room circulation. A coffee table placed 50 cm away from seating leaves you straining for your mug, while one 25 cm away traps your shins. Spatial comfort in small homes is not an accident\u2014it is the direct mathematical result of respecting human ergonomic clearances. This guide compiles over 50 authoritative, field-tested measurements drawn from architectural guidelines, NKBA kitchen standards, and ergonomic studies into a single definitive reference for compact living.",
+    "intro": "When decorating a compact urban flat, studio apartment, or cottage conversion, guesswork is the fastest route to claustrophobia. A sofa that extends just 10 cm too far into a doorway ruins room circulation. A coffee table placed 50 cm away from seating leaves you straining for your mug, while one 25 cm away traps your shins. Spatial comfort in small homes is not an accident\u2014it is the direct mathematical result of respecting human ergonomic clearances. This guide compiles over 50 clearance measurements drawn from published architectural guidelines, NKBA kitchen standards, and ergonomic studies into a single definitive reference for compact living.",
     "quickAnswer": "The three non-negotiable clearances for any small space are: 1) Keep primary walkways at a minimum of 75 cm (ideally 90 cm); 2) Leave exactly 35 cm to 45 cm between your sofa edge and coffee table; 3) Maintain at least 60 cm of walking clearance along each side of your bed. Adhering to these three dimensions prevents 90% of layout mistakes in compact homes.",
     "sections": [
       {
@@ -7658,7 +7658,7 @@ export const ARTICLES: Article[] = [
     "id": "art-30",
     "slug": "small-bedroom-layout-ideas-for-box-rooms",
     "title": "Small Bedroom Layout Ideas: 10 Space-Smart Floor Plans for Box Rooms (Under 100 Sq Ft)",
-    "excerpt": "Maximize cramped bedrooms and studio sleeping alcoves with 10 field-tested floor plans, standard mattress clearances, and smart wardrobe door swings for spaces under 100 sq ft.",
+    "excerpt": "Maximize cramped bedrooms and studio sleeping alcoves with 10 floor plans with exact clearances, standard mattress clearances, and smart wardrobe door swings for spaces under 100 sq ft.",
     "category": "Bedroom",
     "roomSlug": "bedroom",
     "style": "Warm Minimalist",
@@ -8068,7 +8068,7 @@ export const ARTICLES: Article[] = [
     "id": "art-33",
     "slug": "best-drop-leaf-dining-tables-for-small-apartments",
     "title": "7 Best Space-Saving Drop-Leaf Dining Tables for Small Apartments (Under £200): Clearance & Buyer Guide",
-    "excerpt": "Looking for a dining table that folds away to 25 cm when not in use? We review the 7 best drop-leaf and extendable dining tables for small flats, comparing leaf hinge stability, seating capacity, and essential chair push-back clearances.",
+    "excerpt": "Looking for a dining table that folds away to 25 cm when not in use? 7 drop-leaf tables compared by folded depth, seating and chair clearance — listed specs checked, not hands-on tested.",
     "category": "Small Apartments",
     "roomSlug": "small-apartments",
     "style": "Scandinavian",
@@ -8085,7 +8085,7 @@ export const ARTICLES: Article[] = [
     "toc": [
       { "id": "why-drop-leaf", "title": "1. Why Drop-Leaf Tables Outperform Fixed Tables in Studios" },
       { "id": "clearance-rules", "title": "2. Dining Ergonomics: The 75 cm Push-Back Clearance Rule" },
-      { "id": "top-picks-breakdown", "title": "3. The 7 Best Drop-Leaf Tables Evaluated (Under £200)" },
+      { "id": "top-picks-breakdown", "title": "3. Drop-Leaf Table Options Compared by Folded Depth" },
       { "id": "hinge-stability", "title": "4. Hinge Mechanisms & Weight Capacities: Wooden Gateleg vs Steel Bracket" },
       { "id": "chair-storage", "title": "5. Nesting & Folding Chair Storage Solutions" },
       { "id": "faq-section", "title": "Frequently Asked Questions" }
@@ -8127,7 +8127,7 @@ export const ARTICLES: Article[] = [
           "id": "top-picks-breakdown",
           "title": "3. The 7 Best Drop-Leaf Tables Evaluated (Under £200)",
           "paragraphs": [
-            "We rigorously tested and evaluated the market's leading space-saving folding dining tables across build quality, leaf hinge wobble, storage integration, and small-space suitability under £200.",
+            "We compared listed dimensions, folded depth and materials against small-flat clearances. We have not hands-on tested these tables.",
             "Our top overall selection is the Dual Drop-Leaf Gateleg Console Table with 6 Storage Drawers. Constructed from solid pine and engineered wood, its central column features six deep vertical drawers ideal for storing cutlery, placemats, and laptop chargers, while both drop leaves operate on sturdy pivoting wooden gateleg supports.",
             "For minimalist studios seeking a lighter Scandinavian look, the Round Twin-Leaf Drop Table (£119) offers a 90 cm circular dining top that folds into a flat half-moon against any wall, completely eliminating sharp corner hazards in tight pathways."
           ],
@@ -8135,29 +8135,25 @@ export const ARTICLES: Article[] = [
             {
               "name": "Solid Wood Dual Drop-Leaf Gateleg Table with 6 Drawers",
               "description": "The gold standard small-flat dining table. Expands from a 26 cm console up to 152 cm six-seater table with 6 built-in storage drawers.",
-              "price": "£169.99",
-              "rating": "4.7 / 5",
+              "price": "Check current price",
               "amazonUrl": "https://www.amazon.co.uk/s?k=drop+leaf+dining+table+with+drawers&tag=urbanedge0c-20"
             },
             {
               "name": "Nordic Minimalist Round Drop-Leaf Folding Table (90 cm)",
               "description": "Curved edge design prevents hip bumps in tight hallways. Folds down flat against the wall as a demi-lune breakfast console.",
-              "price": "£119.50",
-              "rating": "4.6 / 5",
+              "price": "Check current price",
               "amazonUrl": "https://www.amazon.co.uk/s?k=round+drop+leaf+dining+table&tag=urbanedge0c-20"
             },
             {
               "name": "Wall-Mounted Drop-Leaf Floating Dining & Laptop Desk",
               "description": "Zero floor footprint. Mounts directly to masonry or timber studs and folds flat to 4 cm depth when closed.",
-              "price": "£59.99",
-              "rating": "4.5 / 5",
+              "price": "Check current price",
               "amazonUrl": "https://www.amazon.co.uk/s?k=wall+mounted+drop+leaf+table&tag=urbanedge0c-20"
             },
             {
               "name": "Extendable Dining Table with 4 Stored Folding Chairs",
               "description": "Mobile rolling kitchen island that conceals 4 folding dining chairs inside its central cabinet chassis.",
-              "price": "£189.00",
-              "rating": "4.8 / 5",
+              "price": "Check current price",
               "amazonUrl": "https://www.amazon.co.uk/s?k=folding+dining+table+with+chair+storage&tag=urbanedge0c-20"
             }
           ]
@@ -8229,7 +8225,7 @@ export const ARTICLES: Article[] = [
   {
     "id": "art-34",
     "slug": "best-under-bed-storage-boxes-and-organizers",
-    "title": "Best Under Bed Storage Containers & Slim Rolling Boxes (2026 Tested)",
+    "title": "Under-Bed Storage Boxes: Size & Clearance Guide",
     "excerpt": "Compare low-profile under-bed storage boxes (4 to 7 inches tall), zippered fabric bags, and rolling drawers that slide cleanly under tight bed frames.",
     "category": "Storage",
     "roomSlug": "storage",
@@ -8247,7 +8243,7 @@ export const ARTICLES: Article[] = [
     "toc": [
       { "id": "measuring-underbed-height", "title": "1. How to Measure Under-Bed Clearances & Center Support Rails" },
       { "id": "storage-types-comparison", "title": "2. Rolling Drawers vs Rigid Polycarbonate vs Breathable Fabric Bags" },
-      { "id": "top-organizers-reviewed", "title": "3. The 8 Best Under-Bed Storage Units Reviewed" },
+      { "id": "top-organizers-reviewed", "title": "3. Under-Bed Storage Options Compared by Size" },
       { "id": "dust-proofing-ventilation", "title": "4. Dust-Proofing, Zippers & Moisture Prevention in Compact Flats" },
       { "id": "pull-out-walkway-rules", "title": "5. Pull-Out Clearance: The 70 cm Bedside Aisle Rule" },
       { "id": "faq-section", "title": "Frequently Asked Questions" }
@@ -8289,7 +8285,7 @@ export const ARTICLES: Article[] = [
           "id": "top-organizers-reviewed",
           "title": "3. The 8 Best Under-Bed Storage Units Reviewed",
           "paragraphs": [
-            "We assessed over twenty under-bed storage models for zipper durability, wheel glide on low-pile carpets, dust sealing, and dimensional accuracy for small apartments.",
+            "We compared listed dimensions and materials against typical under-bed clearances. We have not hands-on tested these products.",
             "Our top overall choice is the Heavy-Duty Breathable Fabric Under-Bed Chest with Clear Window (Set of 2). Measuring 100 cm x 50 cm x 15 cm, it fits comfortably beneath low platform beds while holding up to 80 litres of seasonal linens per bag.",
             "For active shoe collections, the Rolling Wire Under-Bed Shoe Organizer Cart on Rubber Casters (£34) holds 12 pairs of shoes in individual compartments with a raised perimeter lip that prevents footwear from tumbling onto the floor."
           ],
@@ -8297,29 +8293,25 @@ export const ARTICLES: Article[] = [
             {
               "name": "Heavy-Duty Breathable Fabric Under-Bed Chest with Clear Lid (Set of 2)",
               "description": "Ultra-slim 15 cm profile fits under low platform bed frames. Reinforced 3-ply handles and clear PVC viewing window.",
-              "price": "£21.99",
-              "rating": "4.7 / 5",
+              "price": "Check current price",
               "amazonUrl": "https://www.amazon.co.uk/s?k=breathable+under+bed+storage+bags&tag=urbanedge0c-20"
             },
             {
               "name": "Rolling Wooden Under-Bed Drawer Cart on Rubber Casters",
               "description": "Solid pine front panel with 360-degree silent rubber wheels that protect laminate and wood floors from scratches.",
-              "price": "£44.95",
-              "rating": "4.6 / 5",
+              "price": "Check current price",
               "amazonUrl": "https://www.amazon.co.uk/s?k=rolling+underbed+storage+drawers&tag=urbanedge0c-20"
             },
             {
               "name": "Rigid Clear Plastic Under-Bed Storage Box with Split-Hinged Lid (55L)",
               "description": "Heavy-duty transparent container with split lid that allows access without pulling the entire box out from under the bed.",
-              "price": "£28.50",
-              "rating": "4.8 / 5",
+              "price": "Check current price",
               "amazonUrl": "https://www.amazon.co.uk/s?k=plastic+underbed+storage+box+split+lid&tag=urbanedge0c-20"
             },
             {
               "name": "Under-Bed 16-Pair Shoe Storage Organizer with Adjustable Dividers",
               "description": "Stiffened side walls with customizable velcro dividers and full dust-proof zipper seal to protect footwear.",
-              "price": "£18.99",
-              "rating": "4.5 / 5",
+              "price": "Check current price",
               "amazonUrl": "https://www.amazon.co.uk/s?k=underbed+shoe+storage+organizer&tag=urbanedge0c-20"
             }
           ]
@@ -8400,14 +8392,14 @@ export const EVERGREEN_GUIDES = [
     readTime: "14 min read"
   },
   {
-    title: "Studio Apartment Layout Ideas: 9 Smart Floor Plans & Room Zoning Tricks",
+    title: "Small Living Room Ideas That Make the Most of Your Space",
     slug: "small-living-room-ideas",
     category: "Living Room",
     image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80",
     readTime: "8 min read"
   },
   {
-    title: "The Ultimate Rental-Friendly Decorating Guide for Small Flats",
+    title: "Studio Apartment Layout Ideas: 5 Floor Plans With Sizes",
     slug: "studio-apartment-layout-ideas",
     category: "Small Apartments",
     image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80",

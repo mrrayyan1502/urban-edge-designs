@@ -5,6 +5,7 @@ import { ARTICLES, SHOP_THE_LOOK_ROOMS } from "@/data/contentData";
 import PinterestButton from "@/components/PinterestButton";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import { usePageMeta } from "@/lib/usePageMeta";
+import { getSeoOverride } from "@/lib/routeMeta";
 import NotFound from "@/components/NotFound";
 import ClearanceCalculator from "@/components/ClearanceCalculator";
 
@@ -20,9 +21,10 @@ export default function ArticlePage() {
   const article = ARTICLES.find((a) => a.slug === slug);
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
 
+  const seoOverride = article ? getSeoOverride(`/ideas/${article.slug}`) : undefined;
   usePageMeta(
-    article ? `${article.title} | Urban Edge Design` : "Page Not Found | Urban Edge Design",
-    article ? article.excerpt : "The requested article could not be found.",
+    seoOverride?.title ?? (article ? `${article.title} | Urban Edge Design` : "Page Not Found | Urban Edge Design"),
+    seoOverride?.description ?? (article ? article.excerpt : "The requested article could not be found."),
     !article,
     article?.heroImage
   );
@@ -32,59 +34,10 @@ export default function ArticlePage() {
   const relatedArticles = ARTICLES.filter((a) => article.relatedArticleSlugs?.includes(a.slug));
   const relatedRooms = SHOP_THE_LOOK_ROOMS.filter((r) => article.relatedShopLookSlugs?.includes(r.slug));
 
-  // Schema.org Article + FAQ JSON-LD
-  const articleJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": article.title,
-    "description": article.excerpt,
-    "image": article.heroImage,
-    "datePublished": article.publishDate,
-    "dateModified": article.updatedDate,
-    "author": {
-      "@type": "Organization",
-      "name": article.author.name
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Urban Edge Design",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://urban-edge-designs.com/og-image.png"
-      }
-    }
-  };
-
-  const breadcrumbJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://urban-edge-designs.com/" },
-      { "@type": "ListItem", "position": 2, "name": article.category, "item": `https://urban-edge-designs.com/category/${article.roomSlug}` },
-      { "@type": "ListItem", "position": 3, "name": article.title, "item": `https://urban-edge-designs.com/ideas/${article.slug}` }
-    ]
-  };
-
-  const faqJsonLd = article.faqs.length > 0 ? {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": article.faqs.map((f) => ({
-      "@type": "Question",
-      "name": f.question,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": f.answer
-      }
-    }))
-  } : null;
 
   return (
     <div className="bg-[#f8f5ee] font-sans text-[#171611] min-h-screen pb-24">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
-      {faqJsonLd && (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      )}
+      {/* Schema is emitted once by routeMeta during prerender (single source). */}
 
       {/* Breadcrumb Header */}
       <div className="bg-[#ebe3d5]/50 border-b border-[#ebe3d5] py-3 text-xs text-[#171611]/60 font-sans">
@@ -138,6 +91,7 @@ export default function ArticlePage() {
         {/* Hero Image */}
         <div className="mt-8 max-w-5xl mx-auto relative rounded-2xl overflow-hidden border border-[#ded4c2] shadow-lg">
           <img
+            fetchPriority="high"
             src={article.heroImage}
             alt={article.title}
             className="w-full h-[360px] sm:h-[480px] object-cover"
@@ -258,6 +212,7 @@ export default function ArticlePage() {
                 {sec.image && (
                   <div className="relative rounded-2xl overflow-hidden border border-[#ded4c2] my-6 group shadow-sm">
                     <img
+                      loading="lazy"
                       src={sec.image}
                       alt={sec.imageAlt || sec.title}
                       className="w-full h-[320px] object-cover"

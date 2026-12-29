@@ -24,7 +24,7 @@ export default function ShopTheLookPage() {
       : invalidRoom
         ? "The requested room collection could not be found."
         : "Explore curated small-space furniture packages and shoppable room lookbooks for apartments, living rooms, and bedrooms from Urban Edge Design.",
-    invalidRoom,
+    true, // Phase 1: shop-look pages de-indexed until rebuilt with named, dimensioned products
     activeRoom?.heroImage
   );
 
@@ -263,7 +263,7 @@ export default function ShopTheLookPage() {
                   </li>
                   <li>
                     <Link to="/affiliate-disclosure" className="text-[#171611]/60 hover:underline">
-                      Affiliate & Advertising Disclosure: Learn How We Review Products →
+                      Affiliate & Advertising Disclosure: How we compare products (specs, not hands-on tests) →
                     </Link>
                   </li>
                 </ul>

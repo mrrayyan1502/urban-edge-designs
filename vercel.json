@@ -25,6 +25,136 @@
       "permanent": true
     },
     {
+      "source": "/small-balcony-design-ideas",
+      "destination": "/ideas/small-balcony-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-balcony-design-ideas/",
+      "destination": "/ideas/small-balcony-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-apartment-design-ideas",
+      "destination": "/category/small-apartments",
+      "permanent": true
+    },
+    {
+      "source": "/small-apartment-design-ideas/",
+      "destination": "/category/small-apartments",
+      "permanent": true
+    },
+    {
+      "source": "/small-apartment-living-room-ideas",
+      "destination": "/ideas/small-living-room-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-apartment-living-room-ideas/",
+      "destination": "/ideas/small-living-room-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/modern-desk-setup-small-apartment",
+      "destination": "/ideas/small-home-office-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/modern-desk-setup-small-apartment/",
+      "destination": "/ideas/small-home-office-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-apartment-bedroom-ideas",
+      "destination": "/ideas/small-bedroom-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-apartment-bedroom-ideas/",
+      "destination": "/ideas/small-bedroom-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/minimalist-living-room-ideas-small-apartment",
+      "destination": "/ideas/small-living-room-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/minimalist-living-room-ideas-small-apartment/",
+      "destination": "/ideas/small-living-room-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-kitchen-design-ideas",
+      "destination": "/ideas/small-kitchen-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-kitchen-design-ideas/",
+      "destination": "/ideas/small-kitchen-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-space-living-ideas",
+      "destination": "/category/small-apartments",
+      "permanent": true
+    },
+    {
+      "source": "/small-space-living-ideas/",
+      "destination": "/category/small-apartments",
+      "permanent": true
+    },
+    {
+      "source": "/budget-home-decor-ideas",
+      "destination": "/ideas/small-space-decor-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/budget-home-decor-ideas/",
+      "destination": "/ideas/small-space-decor-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-bathroom-design-ideas",
+      "destination": "/ideas/small-bathroom-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-bathroom-design-ideas/",
+      "destination": "/ideas/small-bathroom-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-living-room-ideas",
+      "destination": "/ideas/small-living-room-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-living-room-ideas/",
+      "destination": "/ideas/small-living-room-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-home-office-ideas",
+      "destination": "/ideas/small-home-office-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/small-home-office-ideas/",
+      "destination": "/ideas/small-home-office-ideas",
+      "permanent": true
+    },
+    {
+      "source": "/decor-ideas",
+      "destination": "/category/decor",
+      "permanent": true
+    },
+    {
+      "source": "/decor-ideas/",
+      "destination": "/category/decor",
+      "permanent": true
+    },
+    {
       "source": "/about",
       "destination": "/about-us",
       "permanent": true
@@ -63,10 +193,28 @@
       "source": "/pricing",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/cookie-policy",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/advertising-policy",
+      "destination": "/editorial-policy",
+      "permanent": true
+    },
+    {
+      "source": "/content-corrections",
+      "destination": "/editorial-policy",
+      "permanent": true
     }
   ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
   "headers": [
     {
