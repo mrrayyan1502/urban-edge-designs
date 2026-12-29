@@ -6,6 +6,7 @@ import NotFound from "@/components/NotFound";
 import PinterestButton from "@/components/PinterestButton";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import { usePageMeta } from "@/lib/usePageMeta";
+import { getSeoOverride } from "@/lib/routeMeta";
 
 export default function CategoryPage() {
   const { slug } = useParams<{ slug: string }>();
@@ -15,9 +16,10 @@ export default function CategoryPage() {
 
   const category = CATEGORIES.find((c) => c.slug === slug);
 
+  const seoOverride = category ? getSeoOverride(`/category/${category.slug}`) : undefined;
   usePageMeta(
-    category ? `${category.name} Ideas & Small Space Solutions | Urban Edge Design` : "Page Not Found | Urban Edge Design",
-    category ? category.description : "The requested category could not be found.",
+    seoOverride?.title ?? (category ? `${category.name} Ideas & Small Space Solutions | Urban Edge Design` : "Page Not Found | Urban Edge Design"),
+    seoOverride?.description ?? (category ? category.description : "The requested category could not be found."),
     !category,
     category?.heroImage
   );
@@ -50,50 +52,9 @@ export default function CategoryPage() {
     (r) => r.roomType.toLowerCase().includes(category.name.toLowerCase()) || r.slug.includes(category.slug)
   );
 
-  const breadcrumbJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://urban-edge-designs.com/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": category.name,
-        "item": `https://urban-edge-designs.com/category/${category.slug}`
-      }
-    ]
-  };
-
   return (
-    <div className="bg-[#f8f5ee] font-sans text-[#171611] min-h-screen pb-20">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
-      />
-      {"faqs" in category && Array.isArray((category as any).faqs) && (category as any).faqs.length > 0 && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              "mainEntity": (category as any).faqs.map((faq: { question: string; answer: string }) => ({
-                "@type": "Question",
-                "name": faq.question,
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": faq.answer
-                }
-              }))
-            })
-          }}
-        />
-      )}
+    <div className="bg-[#f8f5ee] font-sans text-[#171611] min-h-screen">
+      {/* Schema is emitted once by routeMeta during prerender (single source). */}
       {/* Breadcrumb Bar */}
       <div className="bg-[#ebe3d5]/50 border-b border-[#ebe3d5] py-3 text-xs text-[#171611]/60 font-sans">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-2">

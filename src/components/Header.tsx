@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router";
-import { Search, Menu, X, ChevronDown, Sparkles } from "lucide-react";
+import { Search, Menu, X, ChevronDown } from "lucide-react";
 import { CATEGORIES } from "@/data/contentData";
 
 export default function Header({ onOpenSearch }: { onOpenSearch: () => void }) {
@@ -112,13 +112,6 @@ export default function Header({ onOpenSearch }: { onOpenSearch: () => void }) {
             <Link to="/category/decor" className="hover:text-[#8b6f47] transition-colors py-1">
               Decor
             </Link>
-            <Link
-              to="/shop-the-look"
-              className="text-[#8b6f47] font-semibold hover:text-[#171611] transition-colors flex items-center gap-1 py-1"
-            >
-              <Sparkles size={13} />
-              Shop the Look
-            </Link>
           </nav>
 
           {/* Action buttons (Search & Mobile Menu Toggle) */}
@@ -158,13 +151,6 @@ export default function Header({ onOpenSearch }: { onOpenSearch: () => void }) {
                   {cat.name}
                 </Link>
               ))}
-              <Link
-                to="/shop-the-look"
-                className="font-semibold text-[#8b6f47] flex items-center gap-1 pt-2"
-              >
-                <Sparkles size={14} />
-                Shop the Look
-              </Link>
               <Link to="/about-us" className="text-xs uppercase tracking-wider text-[#171611]/60 pt-2">
                 About Urban Edge Design
               </Link>

@@ -15,19 +15,19 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
     sections: [
       {
         heading: "Our Mission",
-        text: "Urban Edge Design was founded to solve a real, everyday modern challenge: the vast majority of mainstream interior design publications focus on sprawling suburban homes and multimillion-pound estates, leaving apartment dwellers, studio renters, and compact urban homeowners without practical spatial guidance. Our publication bridges that gap with field-tested architectural clearances, multi-functional furniture benchmarks, and honest interior design insights designed specifically for spaces under 75 square metres."
+        text: "Urban Edge Design was founded to solve a real, everyday modern challenge: the vast majority of mainstream interior design publications focus on sprawling suburban homes and multimillion-pound estates, leaving apartment dwellers, studio renters, and compact urban homeowners without practical spatial guidance. Our publication bridges that gap with clearance measurements from published architectural standards, multi-functional furniture guidance, and honest interior design insights designed specifically for spaces under 75 square metres."
       },
       {
         heading: "Who We Are",
-        text: "Founded by Mr Ash, an interior design researcher and small-space enthusiast, Urban Edge Design operates with an independent editorial desk. We work directly with spatial planning principles, ergonomic standards (including NKBA and Neufert data), and real apartment floor plans to curate living rooms, bedrooms, kitchens, and multi-purpose studio zones that balance aesthetic calm with genuine functional utility."
+        text: "Founded by Mr Ash in London, Urban Edge Design is run independently. We work from spatial planning principles and ergonomic standards (including NKBA and Neufert data), with dimensioned layout plans, to curate living rooms, bedrooms, kitchens, and multi-purpose studio zones that balance aesthetic calm with genuine functional utility."
       },
       {
         heading: "Editorial Integrity & Fact-Checking",
-        text: "We believe trust is earned through rigor. Every dimension, walkway clearance, and furniture recommendation published across our 29+ guides is cross-referenced against architectural standards, manufacturer specifications, and real room constraints. We do not publish fabricated user testimonials, AI hallucinations, or unverified claims. When we cite a measurement, we explain the human ergonomic context behind it."
+        text: "We believe trust is earned through rigor. Every dimension, walkway clearance, and furniture recommendation published in our guides is cross-referenced against architectural standards and manufacturer specifications. Measurements are checked against the cited standards; errors are corrected when reported. When we cite a measurement, we explain the human ergonomic context behind it."
       },
       {
         heading: "Contact & Editorial Office",
-        text: "We welcome feedback, reader floor plans, and industry commentary. You can contact our editorial desk directly at contact@urban-edge-designs.com or via our dedicated contact page."
+        text: "We welcome feedback, reader floor plans, and industry commentary. You can contact us at contact@urban-edge-designs.com or via our dedicated contact page."
       }
     ]
   },
@@ -39,15 +39,15 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
     sections: [
       {
         heading: "Editorial & Press Inquiries",
-        text: "Have a design story, innovative compact furniture launch, or architectural perspective to share? Reach our editorial desk at contact@urban-edge-designs.com. We respond to all verified press inquiries within 48 business hours."
+        text: "Have a design story, innovative compact furniture launch, or architectural perspective to share? Reach us at contact@urban-edge-designs.com."
       },
       {
         heading: "Affiliate & Brand Partnerships",
-        text: "For brand collaborations, ethical affiliate partnerships, and media kit inquiries, email partnerships@urban-edge-designs.com. Note that sponsored content must meet our strict small-space utility criteria and will always be transparently labelled."
+        text: "For brand collaborations and ethical affiliate partnerships, email contact@urban-edge-designs.com. Note that sponsored content must meet our strict small-space utility criteria and will always be transparently labelled."
       },
       {
         heading: "Corrections & Feedback",
-        text: "If you have spotted an outdated dimension, broken reference link, or factual inaccuracy in any of our guides, please email us directly with the subject line '[Correction Request]' to ensure immediate review by our research team."
+        text: "If you have spotted an outdated dimension, broken reference link, or factual inaccuracy in any of our guides, please email us directly with the subject line '[Correction Request]' so we can review and correct it."
       }
     ]
   },
@@ -71,7 +71,7 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
       },
       {
         heading: "4. Third-Party Advertising & Google AdSense / DoubleClick DART Cookies",
-        text: "Urban Edge Design partners with third-party advertising companies, including Google AdSense, to serve advertisements when you visit our website. These companies may use cookies, web beacons, and similar technologies to collect non-personally identifiable information (such as your IP address, browser type, and pages visited) to serve advertisements tailored to your interests. Specifically: (a) Google, as a third-party vendor, uses cookies to serve ads on our site; (b) Google's use of the DoubleClick DART cookie enables it and its partners to serve ads to our users based on their visits to Urban Edge Design and other sites across the Internet; (c) Users may opt out of the use of the DART cookie for interest-based advertising by visiting the Google Ad and Content Network Privacy Policy at https://policies.google.com/technologies/ads or the Network Advertising Initiative opt-out page at https://optout.networkadvertising.org/."
+        text: "Urban Edge Design may display advertising, including Google AdSense, once approved. If advertising is enabled, third-party advertising companies may serve advertisements when you visit our website. These companies may use cookies, web beacons, and similar technologies to collect non-personally identifiable information (such as your IP address, browser type, and pages visited) to serve advertisements tailored to your interests. Specifically: (a) Google, as a third-party vendor, uses cookies to serve ads on our site; (b) Google's use of the DoubleClick DART cookie enables it and its partners to serve ads to our users based on their visits to Urban Edge Design and other sites across the Internet; (c) Users may opt out of the use of the DART cookie for interest-based advertising by visiting the Google Ad and Content Network Privacy Policy at https://policies.google.com/technologies/ads or the Network Advertising Initiative opt-out page at https://optout.networkadvertising.org/."
       },
       {
         heading: "5. User Choices & Cookie Management",
@@ -79,11 +79,11 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
       },
       {
         heading: "6. GDPR & UK Data Protection Rights",
-        text: "If you are a resident of the European Economic Area (EEA) or the United Kingdom, you have comprehensive rights under the GDPR and UK Data Protection Act, including: the right to access your personal data, the right to rectify inaccurate records, the right to erasure ('right to be forgotten'), the right to restrict processing, and the right to data portability. To exercise any of these rights, contact us at urbanedgedesigns88@gmail.com."
+        text: "If you are a resident of the European Economic Area (EEA) or the United Kingdom, you have comprehensive rights under the GDPR and UK Data Protection Act, including: the right to access your personal data, the right to rectify inaccurate records, the right to erasure ('right to be forgotten'), the right to restrict processing, and the right to data portability. To exercise any of these rights, contact us at contact@urban-edge-designs.com."
       },
       {
         heading: "7. California Consumer Privacy Act (CCPA / CPRA)",
-        text: "Under the California Consumer Privacy Act, California consumers have the right to request disclosure of personal information collected, request deletion of personal information, and opt out of the sale or sharing of personal information. Urban Edge Design does not sell consumer personal information. To submit a CCPA inquiry, email urbanedgedesigns88@gmail.com."
+        text: "Under the California Consumer Privacy Act, California consumers have the right to request disclosure of personal information collected, request deletion of personal information, and opt out of the sale or sharing of personal information. Urban Edge Design does not sell consumer personal information. To submit a CCPA inquiry, email contact@urban-edge-designs.com."
       },
       {
         heading: "8. Children's Privacy (COPPA Compliance)",
@@ -103,7 +103,7 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
       },
       {
         heading: "2. Categories of Cookies We Use",
-        text: "Urban Edge Design utilizes three categories of cookies: (a) Strictly Necessary Cookies: Essential for the operation of the website, including remembering your cookie consent choices and theme settings; (b) Performance & Analytics Cookies: Anonymized metrics to understand which design articles and dimensions guides receive the most readership; (c) Advertising & Targeting Cookies: Placed by authorized advertising partners such as Google AdSense to deliver relevant advertisements and measure ad performance."
+        text: "Urban Edge Design utilizes three categories of cookies: (a) Strictly Necessary Cookies: Essential for the operation of the website, including remembering your cookie consent choices and theme settings; (b) Performance & Analytics Cookies: Anonymized metrics to understand which design articles and dimensions guides receive the most readership; (c) Advertising & Targeting Cookies: Placed by advertising partners, if advertising is enabled, to deliver relevant advertisements and measure ad performance."
       },
       {
         heading: "3. Controlling Your Cookies",
@@ -155,7 +155,7 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
       },
       {
         heading: "Display Advertising Disclosure",
-        text: "Urban Edge Design displays third-party programmatic advertisements (including Google AdSense). These advertisements are dynamically served by ad networks and are clearly separated from our editorial content."
+        text: "Urban Edge Design may display third-party advertisements; affiliate links are disclosed on the pages where they appear, and advertising is kept clearly separate from editorial content."
       }
     ]
   },
@@ -163,7 +163,7 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
     slug: "editorial-policy",
     title: "Editorial Policy & Standards",
     lastUpdated: "October 2026",
-    summary: "Our principles of ergonomic accuracy, human authorship, and verified spatial advice.",
+    summary: "How our guides are researched, checked against cited standards, and corrected.",
     sections: [
       {
         heading: "1. Spatial Accuracy & Ergonomic Benchmarks",
@@ -171,7 +171,7 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
       },
       {
         heading: "2. Human-Centric Research",
-        text: "Every guide is conceived, structured, and researched by real interior design enthusiasts and researchers. We do not publish automated, unedited AI content or generic filler text."
+        text: "Guides are researched and edited by Mr Ash; measurements are checked against the cited standards. If you spot an error, contact us and we will correct it."
       },
       {
         heading: "3. Objective Critiques",
@@ -195,7 +195,7 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
       },
       {
         heading: "3. Google AdSense & Third-Party Ad Networks",
-        text: "Our display advertising complies with Google AdSense Program Policies, including restrictions against invalid traffic, deceptive ad placements, or encouraging accidental clicks."
+        text: "If display advertising is enabled, it will comply with Google AdSense Program Policies, including restrictions against invalid traffic, deceptive ad placements, or encouraging accidental clicks."
       }
     ]
   },
@@ -207,7 +207,7 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
     sections: [
       {
         heading: "Image Sources & Licensing",
-        text: "Editorial photography featured on Urban Edge Design is sourced from licensed commercial photo libraries (including Unsplash and Pexels) under permissible editorial licenses, as well as original vector graphics and diagrammatic illustrations produced in-house. All rights remain with the respective original photographers and copyright holders."
+        text: "Editorial photography featured on Urban Edge Design is sourced from licensed commercial photo libraries (including Unsplash and Pexels) under permissible editorial licenses,  All rights remain with the respective original photographers and copyright holders."
       },
       {
         heading: "DMCA & Copyright Inquiries",
@@ -227,7 +227,7 @@ export const TRUST_DOCS: Record<string, TrustDoc> = {
       },
       {
         heading: "Submitting a Correction",
-        text: "If you detect any factual error or broken link in our content, please notify our editorial desk at contact@urban-edge-designs.com. Every inquiry is verified and addressed promptly."
+        text: "If you detect any factual error or broken link in our content, please notify us at contact@urban-edge-designs.com. Every inquiry is verified and addressed promptly."
       }
     ]
   }
