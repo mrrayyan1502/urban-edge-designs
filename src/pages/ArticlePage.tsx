@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useParams, Link } from "react-router";
 import { ChevronRight, Clock, Calendar, HelpCircle, Sparkles, AlertCircle, List, ExternalLink, Table } from "lucide-react";
-import { ARTICLES, SHOP_THE_LOOK_ROOMS } from "@/data/contentData";
+import { ARTICLES } from "@/data/contentData";
 import PinterestButton from "@/components/PinterestButton";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import { usePageMeta } from "@/lib/usePageMeta";
@@ -14,6 +14,46 @@ const SECTION_ANCHOR_ALIASES: Record<string, string[]> = {
   "bedroom-bed-clearances": ["bedroom-ergonomics"],
   "kitchen-work-aisles": ["galley-kitchen-work-aisles"],
   "dining-table-clearances": ["dining-area-spacing"]
+};
+
+
+const CONTEXTUAL_LINKS: Record<string, { before: string; anchor: string; to: string; after: string }[]> = {
+  "small-balcony-ideas": [
+    { before: "Before buying anything, check the clearances in our ", anchor: "small-space dimensions guide", to: "/ideas/small-space-dimensions-guide", after: " so seating and planters leave a usable walkway." },
+    { before: "Renting? Pair these layouts with ", anchor: "rental-friendly decorating ideas", to: "/ideas/rental-friendly-decorating-ideas", after: " that keep your deposit safe." },
+    { before: "Short on storage indoors too? See ", anchor: "small apartment storage ideas", to: "/ideas/small-apartment-storage-ideas", after: " for vertical, no-drill options." },
+    { before: "More compact-home guides are collected in our ", anchor: "small apartment ideas hub", to: "/category/small-apartments", after: "." },
+  ],
+  "small-living-room-ideas": [
+    { before: "Start with the measurements: our ", anchor: "small-space dimensions guide", to: "/ideas/small-space-dimensions-guide", after: " lists sofa, rug and walkway clearances in one table." },
+    { before: "Choosing between layouts? Compare ", anchor: "4 small living room floor plans with sizes", to: "/ideas/small-living-room-layout-ideas", after: " before moving furniture." },
+    { before: "TV on the wall or a stand? Read ", anchor: "small living room with TV ideas", to: "/ideas/small-living-room-with-tv", after: " for viewing distance and cable hiding." },
+    { before: "Working from the sofa corner? A ", anchor: "small desk setup for a compact flat", to: "/ideas/small-home-office-ideas", after: " can fit an 80-110cm nook." },
+  ],
+  "small-home-office-ideas": [
+    { before: "Desk depth is only half the decision — check chair and walkway space in the ", anchor: "small-space dimensions guide", to: "/ideas/small-space-dimensions-guide", after: "." },
+    { before: "No spare room? These ", anchor: "studio apartment layout ideas", to: "/ideas/studio-apartment-layout-ideas", after: " show where a desk zone fits without walls." },
+    { before: "Bedroom corner instead? See ", anchor: "small bedroom with desk ideas", to: "/ideas/small-bedroom-with-desk", after: " for bed-plus-desk clearances." },
+    { before: "Keep the rest of the room calm with ", anchor: "small living room ideas", to: "/ideas/small-living-room-ideas", after: " that hide work clutter." },
+  ],
+  "small-space-dimensions-guide": [
+    { before: "Apply these clearances in a ", anchor: "box room layout with exact sizes", to: "/ideas/small-bedroom-layout-ideas-for-box-rooms", after: "." },
+    { before: "For one-room living, use ", anchor: "studio apartment floor plans with sizes", to: "/ideas/studio-apartment-layout-ideas", after: " to zone sleep, work and dining." },
+    { before: "Narrow room? Our ", anchor: "narrow living room layout with TV and dining", to: "/ideas/narrow-living-room-layout-ideas-with-tv-and-dining", after: " works through the width maths." },
+    { before: "Outdoors counts too: ", anchor: "renter-friendly small balcony layouts", to: "/ideas/small-balcony-ideas", after: " use the same walkway rules." },
+  ],
+  "studio-apartment-layout-ideas": [
+    { before: "Every plan here assumes the clearances in our ", anchor: "small-space dimensions guide", to: "/ideas/small-space-dimensions-guide", after: "." },
+    { before: "Need a visual divide? Compare ", anchor: "room divider ideas with storage", to: "/ideas/studio-apartment-room-divider-ideas-with-storage", after: " and light-friendly options." },
+    { before: "Renters should also read ", anchor: "rental-friendly decorating ideas", to: "/ideas/rental-friendly-decorating-ideas", after: " before fixing anything to walls." },
+    { before: "More one-room guides live in the ", anchor: "small apartment ideas hub", to: "/category/small-apartments", after: "." },
+  ],
+  "small-bedroom-layout-ideas-for-box-rooms": [
+    { before: "Check bed and wardrobe clearances against the ", anchor: "small-space dimensions guide", to: "/ideas/small-space-dimensions-guide", after: " before ordering furniture." },
+    { before: "Free floor space with ", anchor: "floating nightstand ideas for small bedrooms", to: "/ideas/floating-nightstand-ideas-for-small-bedrooms", after: "." },
+    { before: "Under-bed space doing nothing? Our ", anchor: "under-bed storage size and clearance guide", to: "/ideas/best-under-bed-storage-boxes-and-organizers", after: " shows what actually fits." },
+    { before: "More compact bedroom help: ", anchor: "small bedroom storage ideas", to: "/ideas/small-bedroom-storage", after: " for wardrobes and corners." },
+  ],
 };
 
 export default function ArticlePage() {
@@ -32,7 +72,6 @@ export default function ArticlePage() {
   if (!article) return <NotFound />;
 
   const relatedArticles = ARTICLES.filter((a) => article.relatedArticleSlugs?.includes(a.slug));
-  const relatedRooms = SHOP_THE_LOOK_ROOMS.filter((r) => article.relatedShopLookSlugs?.includes(r.slug));
 
 
   return (
@@ -105,7 +144,7 @@ export default function ArticlePage() {
         <div className="max-w-4xl mx-auto mt-6 bg-[#ebe3d5]/40 border border-[#ded4c2] rounded-xl p-3.5 flex items-start gap-3 text-xs text-[#171611]/70">
           <AlertCircle size={16} className="text-[#8b6f47] shrink-0 mt-0.5" />
           <p>
-            <strong>Affiliate Disclosure:</strong> Urban Edge Design is reader-supported. When you buy through our links, we may earn an affiliate commission at no extra cost to you. Read our full{" "}
+            <strong>Affiliate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Urban Edge Design is reader-supported; when you buy through our links, we may earn an affiliate commission at no extra cost to you. Read our full{" "}
             <Link to="/affiliate-disclosure" className="underline text-[#8b6f47]">
               disclosure policy
             </Link>.
@@ -150,6 +189,21 @@ export default function ArticlePage() {
                 <p className="text-base text-[#171611] font-medium leading-relaxed">
                   {article.content.quickAnswer}
                 </p>
+              </div>
+            )}
+
+            {/* Contextual internal links to related guides */}
+            {CONTEXTUAL_LINKS[article.slug] && (
+              <div className="space-y-3.5">
+                {CONTEXTUAL_LINKS[article.slug].map((l, i) => (
+                  <p key={i} className="text-[#171611]/85 leading-relaxed font-light">
+                    {l.before}
+                    <Link to={l.to} className="text-[#8b6f47] font-medium underline underline-offset-2 hover:text-[#171611]">
+                      {l.anchor}
+                    </Link>
+                    {l.after}
+                  </p>
+                ))}
               </div>
             )}
 
@@ -380,51 +434,6 @@ export default function ArticlePage() {
             </div>
           </div>
         </div>
-
-        {/* Related Shop the Look Section */}
-        {relatedRooms.length > 0 && (
-          <section className="max-w-4xl mx-auto mt-16 pt-12 border-t border-[#ebe3d5]">
-            <div className="flex items-center justify-between mb-8">
-              <div>
-                <span className="text-xs uppercase tracking-widest text-[#8b6f47] font-bold flex items-center gap-1">
-                  <Sparkles size={13} /> Recreate The Style
-                </span>
-                <h3 className="font-serif text-2xl font-bold text-[#171611]">
-                  Related Shop the Look Rooms
-                </h3>
-              </div>
-            </div>
-            <div className="grid sm:grid-cols-2 gap-6">
-              {relatedRooms.map((room) => (
-                <div
-                  key={room.id}
-                  className="bg-[#f8f5ee] border border-[#ded4c2] rounded-2xl overflow-hidden group shadow-sm flex flex-col justify-between"
-                >
-                  <img
-                    src={room.heroImage}
-                    alt={room.title}
-                    className="w-full h-48 object-cover"
-                  />
-                  <div className="p-5">
-                    <span className="text-[10px] uppercase font-bold text-[#8b6f47]">
-                      {room.style}
-                    </span>
-                    <h4 className="font-serif text-lg font-semibold text-[#171611]">{room.title}</h4>
-                    <p className="text-xs text-[#171611]/70 font-light mt-1 line-clamp-2">
-                      {room.subtitle}
-                    </p>
-                    <Link
-                      to={`/shop-the-look/${room.slug}`}
-                      className="mt-4 w-full py-2.5 rounded-full bg-[#171611] text-[#f8f5ee] text-xs font-semibold text-center hover:bg-[#8b6f47] transition-colors block"
-                    >
-                      Shop This Room
-                    </Link>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
 
         {/* Related Articles */}
         {relatedArticles.length > 0 && (

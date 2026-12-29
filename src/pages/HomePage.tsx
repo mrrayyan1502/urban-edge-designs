@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { ArrowRight, Sparkles, BookOpen, Layers, CheckCircle2, ChevronRight, Compass } from "lucide-react";
-import { ARTICLES, CATEGORIES, SHOP_THE_LOOK_ROOMS, EVERGREEN_GUIDES } from "@/data/contentData";
+import { ARTICLES, CATEGORIES, EVERGREEN_GUIDES } from "@/data/contentData";
 import PinterestButton from "@/components/PinterestButton";
 import AdPlaceholder from "@/components/AdPlaceholder";
 import { usePageMeta } from "@/lib/usePageMeta";
@@ -45,12 +45,6 @@ export default function HomePage() {
                 >
                   <Compass size={16} className="text-[#8b6f47]" /> 50+ Dimensions Guide
                 </Link>
-                <Link
-                  to="/shop-the-look"
-                  className="px-6 py-3.5 rounded-full border border-[#171611]/20 text-[#171611] text-sm font-semibold hover:border-[#171611] transition-colors flex items-center gap-2 bg-[#f8f5ee]"
-                >
-                  <Sparkles size={16} className="text-[#8b6f47]" /> Shop Looks
-                </Link>
               </div>
 
               {/* Trust Badges */}
@@ -83,16 +77,16 @@ export default function HomePage() {
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-[#171611]/80 via-transparent to-transparent flex flex-col justify-end p-6 text-[#f8f5ee]">
                   <span className="text-[10px] uppercase tracking-widest text-[#c8ad7f] font-bold">
-                    Featured Look · Living Room
+                    Featured Guide · Living Room
                   </span>
                   <h3 className="font-serif text-xl font-semibold mt-1">
                     Warm Minimalist Small Living Room
                   </h3>
                   <Link
-                    to="/shop-the-look/warm-minimalist-living-room"
+                    to="/ideas/small-living-room-ideas"
                     className="inline-flex items-center gap-1.5 text-xs text-[#f8f5ee]/90 hover:text-white mt-2 font-medium underline underline-offset-4"
                   >
-                    Shop Furniture & Decor <ChevronRight size={14} />
+                    Small Living Room Ideas <ChevronRight size={14} />
                   </Link>
                 </div>
               </div>
@@ -303,73 +297,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. SHOP THE LOOK FEATURED SECTION */}
-      <section className="py-20 border-b border-[#ebe3d5]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
-            <div>
-              <span className="text-xs uppercase tracking-[0.2em] text-[#8b6f47] font-semibold block mb-1">
-                Curated Furniture & Decor Pairs
-              </span>
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#171611]">
-                Shop the Look
-              </h2>
-            </div>
-            <Link
-              to="/shop-the-look"
-              className="text-xs uppercase font-semibold text-[#8b6f47] hover:text-[#171611] flex items-center gap-1 mt-2 sm:mt-0"
-            >
-              View All Room Looks <ArrowRight size={14} />
-            </Link>
-          </div>
-
-          <div className="grid lg:grid-cols-3 gap-8">
-            {SHOP_THE_LOOK_ROOMS.map((room) => (
-              <div
-                key={room.id}
-                className="bg-[#f8f5ee] border border-[#ded4c2] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group"
-              >
-                <div className="relative h-64 overflow-hidden">
-                  <img
-                    src={room.heroImage}
-                    alt={room.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-3 left-3 bg-[#171611]/80 text-[#f8f5ee] px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-wider">
-                    {room.style}
-                  </div>
-                </div>
-
-                <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
-                  <div>
-                    <h3 className="font-serif text-xl font-semibold text-[#171611] group-hover:text-[#8b6f47] transition-colors">
-                      {room.title}
-                    </h3>
-                    <p className="text-xs text-[#171611]/70 font-light mt-1.5 leading-relaxed">
-                      {room.subtitle}
-                    </p>
-                  </div>
-
-                  {/* Included Products Quick Count */}
-                  <div className="bg-[#ebe3d5]/50 rounded-xl p-3 flex items-center justify-between text-xs text-[#171611]/80 font-medium">
-                    <span>{room.products.length} Curated Items Included</span>
-                    <span className="text-[#8b6f47] font-semibold">From {room.products[0]?.price}</span>
-                  </div>
-
-                  <Link
-                    to={`/shop-the-look/${room.slug}`}
-                    className="w-full py-3 rounded-full bg-[#171611] text-[#f8f5ee] text-xs font-semibold text-center hover:bg-[#8b6f47] transition-colors block"
-                  >
-                    Shop This Room Look
-                  </Link>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 6. POPULAR EVERGREEN GUIDES */}
+      {/* 5. POPULAR EVERGREEN GUIDES */}
       <section className="py-20 bg-[#ebe3d5]/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-10 text-center">
