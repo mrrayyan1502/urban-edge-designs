@@ -56,6 +56,17 @@ const CONTEXTUAL_LINKS: Record<string, { before: string; anchor: string; to: str
   ],
 };
 
+const TOOL_CTA: Record<string, string> = {
+  "small-space-dimensions-guide": "living",
+  "narrow-living-room-layout-ideas-with-tv-and-dining": "living",
+  "small-living-room-layout-ideas": "living",
+  "studio-apartment-layout-ideas": "living",
+  "small-bedroom-layout-ideas-for-box-rooms": "bedroom",
+  "l-shaped-vs-galley-kitchen-for-compact-flats": "kitchen",
+  "small-apartment-dining-room-ideas": "dining",
+  "small-entryway-storage-ideas": "hallway",
+};
+
 export default function ArticlePage() {
   const { slug } = useParams<{ slug: string }>();
   const article = ARTICLES.find((a) => a.slug === slug);
@@ -205,6 +216,16 @@ export default function ArticlePage() {
                   </p>
                 ))}
               </div>
+            )}
+
+            {TOOL_CTA[article.slug] && article.slug !== "small-space-dimensions-guide" && (
+              <p className="bg-[#f4eee4] border border-[#8b6f47]/30 rounded-2xl p-5">
+                Check your own room: use our{" "}
+                <Link to={`/tools/furniture-fit-checker?mode=${TOOL_CTA[article.slug]}`} className="text-[#8b6f47] font-semibold underline underline-offset-2">
+                  free Furniture Fit Checker
+                </Link>{" "}
+                to see the walkway your furniture leaves — and the maximum depth that fits.
+              </p>
             )}
 
             {/* Interactive Clearance Calculator Tool (Flagship Link Magnet) */}

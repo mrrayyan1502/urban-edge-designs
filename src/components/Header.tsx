@@ -109,6 +109,7 @@ export default function Header({ onOpenSearch }: { onOpenSearch: () => void }) {
             <Link to="/category/storage" className="hover:text-[#8b6f47] transition-colors py-1">
               Storage
             </Link>
+            <Link to="/tools/furniture-fit-checker" className="hover:text-[#8b6f47] transition-colors py-1">Fit Checker</Link>
             <Link to="/category/decor" className="hover:text-[#8b6f47] transition-colors py-1">
               Decor
             </Link>
