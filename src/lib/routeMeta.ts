@@ -188,6 +188,32 @@ function getRouteMetaBase(path: string): RouteMeta {
     }
   }
 
+
+  // 3b. Furniture Fit Checker tool
+  if (cleanPath === "/tools/furniture-fit-checker") {
+    const faqs = [
+      ["How much walkway should I leave in a small living room?", "90cm is comfortable for a main walkway and 75cm is the practical minimum. Below 60cm most people turn sideways."],
+      ["How deep can a sofa be in a 3.4m wide room?", "With a 55cm coffee table, 40cm gaps and a 38cm TV console, a 77cm-deep sofa leaves a 90cm walkway; a 92cm sofa leaves 75cm."],
+      ["How much space do I need beside a bed?", "75cm is comfortable, 60cm is the minimum. Hinged wardrobe doors need about 80cm to open fully; sliding doors need none."],
+      ["What is the minimum galley kitchen aisle width?", "NKBA guidance is 107cm for one cook and 122cm for two cooks. 91cm is walkway-only width."],
+      ["How deep can a shoe cabinet be in a 100cm hallway?", "A 25cm cabinet leaves a 75cm passage. A slim 15-17cm tilt-out cabinet leaves 83-85cm."],
+      ["Does the checker work in inches and feet?", "Yes. Switch between cm, metres, inches and feet/inches at the top of the tool."],
+    ];
+    return {
+      title: "Furniture Fit Checker: Will It Fit? (Free, cm & inches)",
+      description: "Free furniture fit checker: enter room and sofa, bed or table sizes to see the walkway left, plus the max depth that fits. cm & inches, no sign-up.",
+      canonicalUrl, ogImage: DEFAULT_IMAGE, ogType: "website",
+      schema: [
+        { "@context": "https://schema.org", "@type": "WebApplication", "name": "Furniture Fit & Clearance Checker", "url": canonicalUrl, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" } },
+        { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faqs.map(([q, a]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": a } })) },
+        { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/` },
+          { "@type": "ListItem", "position": 2, "name": "Furniture Fit Checker", "item": canonicalUrl },
+        ] },
+      ],
+    };
+  }
+
   // 4. Shop the Look (/shop-the-look and /shop-the-look/:slug)
   if (cleanPath === "/shop-the-look") {
     return {

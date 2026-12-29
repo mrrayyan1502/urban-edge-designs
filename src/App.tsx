@@ -9,6 +9,7 @@ import CategoryPage from "@/pages/CategoryPage";
 import ArticlePage from "@/pages/ArticlePage";
 import ShopTheLookPage from "@/pages/ShopTheLookPage";
 import TrustPage from "@/pages/TrustPage";
+import FurnitureFitPage from "@/pages/FurnitureFitPage";
 import NotFound from "@/components/NotFound";
 import { trackPageView } from "@/lib/analytics";
 
@@ -35,6 +36,7 @@ export default function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/category/:slug" element={<CategoryPage />} />
           <Route path="/ideas/:slug" element={<ArticlePage />} />
+          <Route path="/tools/furniture-fit-checker" element={<FurnitureFitPage />} />
           <Route path="/shop-the-look" element={<ShopTheLookPage />} />
           <Route path="/shop-the-look/:slug" element={<ShopTheLookPage />} />
           

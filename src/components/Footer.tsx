@@ -74,6 +74,7 @@ export default function Footer() {
             <ul className="space-y-2.5 text-xs text-[#f8f5ee]/65">
               <li><Link to="/category/storage" className="hover:text-[#c8ad7f]">Storage Solutions</Link></li>
               <li><Link to="/category/decor" className="hover:text-[#c8ad7f]">Decor</Link></li>
+              <li><Link to="/tools/furniture-fit-checker" className="hover:text-[#c8ad7f] font-semibold text-[#c8ad7f]">Furniture Fit Checker</Link></li>
               <li><Link to="/ideas/small-space-dimensions-guide" className="hover:text-[#c8ad7f] font-semibold text-[#c8ad7f]">50+ Dimensions Guide</Link></li>
               <li><Link to="/ideas/small-living-room-ideas" className="hover:text-[#c8ad7f]">Small Living Room Ideas</Link></li>
             </ul>
