@@ -5247,7 +5247,8 @@ export const ARTICLES: Article[] = [
           "If lease restrictions prohibit drilling holes into hallway walls, look at the vertical plane of your internal utility cupboard doors or front entrance door.",
           "Over-door hook brackets lined with protective foam felt slip over the top of standard 35mm doors without leaving scratches or screw holes. They can carry heavy winter parkas, hats, and backpacks effortlessly.",
           "Ensure the brackets are slim enough to allow the door to latch shut smoothly without sticking against the frame."
-        ]
+        ],
+        "tip": "Renting and cannot drill anywhere in the flat? Our <a href=\"/ideas/no-drill-storage-ideas-for-renters\" class=\"text-[#8b6f47] font-semibold underline\">no-drill storage ideas for renters</a> guide covers every room with a deposit-risk table and the exact measurements to take first."
       },
       {
         "id": "high-level-hat-shelves",
@@ -8524,8 +8525,185 @@ export const ARTICLES: Article[] = [
         "answer": "A standard double bed (135 cm x 190 cm) with 20 cm of clearance provides approximately 510 litres of gross volume—enough space to store up to six large 80-litre storage containers."
       }
     ]
+  },
+  {
+    "id": "art-35",
+    "slug": "no-drill-storage-ideas-for-renters",
+    "title": "No-Drill Storage Ideas for Renters: Deposit-Safe UK Guide",
+    "excerpt": "No-drill storage ideas for renters: deposit-risk table by room, exact cm to measure first, and hallway, bathroom and kitchen fixes with no drilling.",
+    "category": "Storage",
+    "roomSlug": "storage",
+    "style": "Warm Minimalist",
+    "color": "Neutral",
+    "budget": "Budget",
+    "space": "Small",
+    "propertyType": "Rental",
+    "heroImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    "pinterestImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=1200",
+    "author": AUTHORS[0],
+    "publishDate": "2026-12-30",
+    "updatedDate": "2026-12-30",
+    "readTime": "10 min read",
+    "toc": [
+      { "id": "deposit-risk-table", "title": "Start Here: Deposit-Risk Table by Room" },
+      { "id": "hallway-no-drill", "title": "1. Hallway: Shoe Storage Without Eating the Passage" },
+      { "id": "bathroom-no-drill", "title": "2. Bathroom: Tension Poles, Over-Door and Suction Honesty" },
+      { "id": "kitchen-no-drill", "title": "3. Kitchen: Fridge-Side Gap and Under-Sink Space" },
+      { "id": "bedroom-no-drill", "title": "4. Bedroom: Under-Bed, Over-Door and Freestanding Rails" },
+      { "id": "living-room-no-drill", "title": "5. Living Room: Low, Wide and Leaning Storage" },
+      { "id": "measure-first-checklist", "title": "6. The Four Fixings, Honestly + Measure-First Checklist" },
+      { "id": "faq-section", "title": "Frequently Asked Questions" }
+    ],
+    "content": {
+      "intro": "Renting a small UK flat usually means one rule above all others: no holes in the walls. That rules out most shelves and hooks, but it does not rule out storage. The trick is to work zone by zone, pick the fixing that matches the surface and the weight, and measure the exact gap before you buy anything — because in a 90cm hallway or a 15cm fridge-side gap, a few centimetres decide whether something fits or blocks the room.",
+      "quickAnswer": "Start with the deposit-risk table below. Freestanding and over-door storage carry no deposit risk if they fit; tension poles and rods are low risk when sized correctly; adhesive hooks are the only common option with a real paint-damage risk, so keep them for light items only. In hallways, keep at least 75cm of clear passage (90cm is comfortable): in a 90cm hall that means storage no deeper than 15cm, in a 100cm hall up to 25cm, and in a 110cm hall a 20cm cabinet still leaves a comfortable 90cm.",
+      "sections": [
+        {
+          "id": "deposit-risk-table",
+          "title": "Start Here: No-Drill Storage by Room, Deposit Risk and What to Measure First",
+          "paragraphs": [
+            "Use this table as the decision step before any shopping. Deposit risk here means the chance of marks, paint damage or wear you could be charged for at check-out — not a guarantee either way. Your tenancy agreement is the final word: some landlords allow picture hooks or small fixings with written permission, and getting that permission in writing is always safer than assuming.",
+            "Method note, honestly: this guide is planning guidance worked out from dimensions and clearances, not hands-on tested product reviews. We have not installed these products in a flat. Every measurement below is something you can check in your own home with a tape measure before spending anything, and listed product dimensions should always be re-checked against the seller's current listing."
+          ],
+          "table": {
+            "caption": "No-drill storage decision table: zone, solution, deposit risk and the measurement that decides it",
+            "headers": ["Zone", "No-drill solution", "Deposit risk", "Measure first (exact cm)"],
+            "rows": [
+              ["Hallway", "Freestanding slim shoe cabinet or bench; over-door hooks on a cupboard door", "None if freestanding; low for over-door (check for rub marks)", "Hall width wall-to-wall; keep 75cm passage minimum, 90cm comfortable"],
+              ["Bathroom", "Tension-pole corner shelves; over-door towel hooks; suction hooks for light items only", "Low for tension/over-door; medium for suction (can fall; marks on some surfaces)", "Floor-to-ceiling height where the pole will stand; door top gap in mm"],
+              ["Kitchen", "Slim rolling cart in the fridge-side gap; freestanding under-sink shelf; tension rod inside a cupboard", "None if freestanding and vents stay clear", "Fridge-side gap width, depth and height; under-sink pipe positions"],
+              ["Bedroom", "Under-bed boxes; over-door hooks; freestanding clothes rail; boxes on top of the wardrobe", "None if freestanding; low for over-door", "Under-bed clearance floor-to-rail; rail footprint depth (about 45-55cm)"],
+              ["Living room", "Low wide cube storage; leaning ladder shelf; behind-sofa console", "None if freestanding and stable; medium for tall leaning units that can mark paint or topple", "Sofa-to-wall gap; walkway left after the unit (75cm minimum)"]
+            ]
+          },
+          "tip": "Not sure a unit fits your hall or room? Run the numbers in our free <a href=\"/tools/furniture-fit-checker?mode=hallway\" class=\"text-[#8b6f47] font-semibold underline\">Furniture Fit Checker (hallway mode)</a> — enter the hall width and the cabinet depth to see the passage left."
+        },
+        {
+          "id": "hallway-no-drill",
+          "title": "1. Hallway: Shoe Storage Without Eating the Passage",
+          "paragraphs": [
+            "The hallway is where no-drill storage succeeds or fails on arithmetic. Keep a clear passage of at least 75cm — below that, most people turn sideways with shopping or a pushchair — and treat 90cm as the comfortable target. Subtract your target passage from the hall width and the answer is the deepest storage you can use: a 90cm hall allows only 15cm of depth for a 75cm passage, a 100cm hall allows 25cm, and a 110cm hall allows 35cm, or a 20cm cabinet if you want to keep the full comfortable 90cm.",
+            "That maths decides the product type. In a 90cm hall, a standard shoe rack 30cm deep leaves just 60cm, which is a squeeze every single day; look instead for the slimmest freestanding tilt-out cabinets around 15cm deep, or skip floor storage and use over-door hooks on a cupboard door for coats and bags. In a 100cm hall, a 17-20cm tilt-out cabinet leaves a workable 80-83cm. In a 110cm hall, you have room for a bench with shoe cubbies about 30cm deep and still keep 80cm clear.",
+            "Measure at skirting-board height as well as at the wall, because skirting can steal 1-2cm, and check the swing of the front door and any cupboard doors before placing anything. A freestanding unit that blocks a door opening fully is a daily annoyance and can mark the door edge over time."
+          ],
+          "specs": [
+            { "label": "90cm hall", "value": "Max 15cm deep for 75cm passage" },
+            { "label": "100cm hall", "value": "Max 25cm deep; 17-20cm cabinet leaves 80-83cm" },
+            { "label": "110cm hall", "value": "20cm cabinet leaves comfortable 90cm; 35cm max" },
+            { "label": "Passage rule", "value": "75cm minimum, 90cm comfortable" }
+          ],
+          "tip": "For the full hallway layout, including benches and drop zones, see our <a href=\"/ideas/small-entryway-storage-ideas\" class=\"text-[#8b6f47] font-semibold underline\">small entryway storage ideas for tight hallways</a>."
+        },
+        {
+          "id": "bathroom-no-drill",
+          "title": "2. Bathroom: Tension Poles, Over-Door Hooks and Suction Honesty",
+          "paragraphs": [
+            "A tension-pole corner unit wedges between floor and ceiling, so it needs no fixings at all — but it only works if the pole's adjustable range covers your ceiling height with room to tension it. Measure floor to ceiling at the exact corner where it will stand (ceilings are rarely perfectly level), and check the listing's minimum and maximum height before ordering. A pole at the very end of its range holds less securely than one in the middle of its range, and heavy bottles belong on the lowest shelf, never the top.",
+            "Over-door hooks are the simplest bathroom win for towels and dressing gowns, with one check people skip: the gap between the top of the door and the frame. Close the door and measure that gap in millimetres, then compare it with the hook bracket thickness. If the bracket is thicker than the gap, the door will not latch properly and the bracket will rub paint off the frame — that rub mark is the deposit risk, not the hook itself. Felt or foam pads on the bracket reduce both noise and marking.",
+            "Suction hooks deserve honesty: they grip only smooth, non-porous surfaces such as glazed tile and glass, they lose grip over time in steam, and they can let go without warning. Treat any stated weight limit as a best-case figure on a perfect surface, keep suction hooks for light items like a flannel or a loofah, and never trust one with anything breakable or heavy above a hard floor."
+          ],
+          "specs": [
+            { "label": "Tension pole check", "value": "Floor-to-ceiling height at the exact corner" },
+            { "label": "Over-door check", "value": "Door top gap (mm) vs bracket thickness" },
+            { "label": "Suction hooks", "value": "Smooth tile/glass only; light items only" },
+            { "label": "Heavy bottles", "value": "Lowest shelf, always" }
+          ],
+          "tip": "More bathroom-specific layouts are in our <a href=\"/ideas/small-bathroom-storage-ideas\" class=\"text-[#8b6f47] font-semibold underline\">small bathroom storage ideas</a> guide."
+        },
+        {
+          "id": "kitchen-no-drill",
+          "title": "3. Kitchen: The Fridge-Side Gap and Under-Sink Space",
+          "paragraphs": [
+            "The gap beside the fridge is the most wasted space in a small kitchen. Measure it properly: width at the narrowest point (skirting boards, pipes and the fridge's own side bulge all count), usable depth from front to wall, and height under any worktop overhang. Slim rolling carts are commonly made around 10cm, 15cm and 20cm wide — the right one is the widest that still rolls in and out freely, so leave at least 1-2cm of slack rather than forcing an exact fit.",
+            "Two cautions. First, fridges need air circulation: do not block vents, and check your fridge manual for the clearance it asks for around the appliance before filling the gap completely. Second, a cart that scrapes the fridge side or the wall every time it moves will leave marks; if it does not roll smoothly on day one, it is the wrong width.",
+            "Under the sink, a freestanding shelf or a tension rod across the cupboard adds a second layer without screws. Measure the cupboard's internal width, the height under the waste trap, and where the pipes actually run — the trap usually hangs lowest in the middle, so a shelf with legs that straddle the pipes, or two small shelves either side, fits better than one wide shelf. A tension rod fitted across the cupboard lets you hang spray bottles by their triggers and frees the cupboard floor; it needs solid cupboard sides to push against and suits light bottles, not a row of full bleach containers."
+          ],
+          "specs": [
+            { "label": "Fridge gap", "value": "Measure width, depth, height; leave 1-2cm slack" },
+            { "label": "Cart widths", "value": "Commonly about 10cm, 15cm or 20cm" },
+            { "label": "Under-sink", "value": "Internal width + height under the waste trap" },
+            { "label": "Ventilation", "value": "Never block fridge vents; check the manual" }
+          ],
+          "tip": "For cupboard-by-cupboard kitchen storage, see our <a href=\"/ideas/small-kitchen-storage-ideas\" class=\"text-[#8b6f47] font-semibold underline\">small kitchen storage ideas</a>."
+        },
+        {
+          "id": "bedroom-no-drill",
+          "title": "4. Bedroom: Under-Bed, Over-Door and Freestanding Rails",
+          "paragraphs": [
+            "Under-bed storage is pure deposit-safe volume: nothing touches a wall. The deciding measurement is the clearance from the floor to the underside of the bed's side rail — commonly somewhere between 15cm and 28cm on modern frames, but measure your own at the lowest point, and check for centre support legs that split the space into two narrower channels. Buy boxes at least 1-2cm lower than the clearance so they slide without catching.",
+            "A freestanding clothes rail replaces a second wardrobe, but budget its full footprint: rails are typically about 45-55cm deep once clothes hang on them, and they need roughly 90-100cm of width to be worth it. Place it against a wall, load heavier items evenly rather than all at one end, and remember a loaded rail is top-heavy — on a hard floor, check it does not creep or wobble before trusting it with a full winter wardrobe.",
+            "Over-door hooks on the bedroom or wardrobe door handle tomorrow's outfit, bags and dressing gowns, subject to the same door-gap check as the bathroom. And the top of a wardrobe is free storage for labelled boxes of off-season items — keep boxes light enough to lift down safely, and leave a small air gap rather than packing them tight against the ceiling in a room prone to condensation."
+          ],
+          "specs": [
+            { "label": "Under-bed clearance", "value": "Measure floor to underside of side rail" },
+            { "label": "Box height", "value": "1-2cm lower than the clearance" },
+            { "label": "Clothes rail footprint", "value": "About 45-55cm deep, 90-100cm wide" },
+            { "label": "Wardrobe-top boxes", "value": "Light items only; leave an air gap" }
+          ],
+          "tip": "Choosing boxes by clearance height is covered in our <a href=\"/ideas/best-under-bed-storage-boxes-and-organizers\" class=\"text-[#8b6f47] font-semibold underline\">under-bed storage boxes size and clearance guide</a>."
+        },
+        {
+          "id": "living-room-no-drill",
+          "title": "5. Living Room: Low, Wide and Leaning Storage",
+          "paragraphs": [
+            "In the living room, freestanding storage is safest when it is low and wide. Cube units and low bookcases about 30-40cm deep hold books, baskets and tech without any fixings, and a unit used as a room divider in a studio should be loaded with the heaviest items on the bottom row so it stays planted. Keep the same walkway rule as the hallway: at least 75cm clear on main routes through the room, 90cm where you can.",
+            "Leaning ladder shelves look renter-friendly because they only touch the wall at the top, but that contact point is exactly where paint gets marked, and a tall leaning unit is inherently top-heavy. If you use one, put felt pads where it meets the wall, keep heavy items on the lowest, deepest shelves, and be honest about stability: tall, narrow freestanding units can topple if climbed on or pulled, which matters in homes with small children or pets. Where a unit would normally be anchored to the wall for safety and you cannot drill, the deposit-safe answer is to choose a lower, wider unit instead — or ask your landlord for written permission to fit an anti-tip strap, since safety comes before deposit.",
+            "The gap behind a sofa pulled slightly off the wall is another free zone: a console about 15-25cm deep behind the sofa holds lamps, chargers and books. Measure the sofa height so the console top sits at or just below the back cushions, and leave room to reach plug sockets without dragging the sofa out."
+          ],
+          "specs": [
+            { "label": "Cube/low units", "value": "About 30-40cm deep; heavy items low" },
+            { "label": "Walkways", "value": "75cm minimum, 90cm comfortable" },
+            { "label": "Behind-sofa console", "value": "About 15-25cm deep" },
+            { "label": "Tall units", "value": "Low and wide beats tall and narrow" }
+          ]
+        },
+        {
+          "id": "measure-first-checklist",
+          "title": "6. The Four Fixings, Honestly + Your Measure-First Checklist",
+          "paragraphs": [
+            "Adhesive hooks are marketed as damage-free, and sometimes they are — but they are the one option here that can genuinely cost deposit money. Adhesive bonds to the paint, not the wall, so on weak or freshly painted surfaces removal can lift paint or plaster paper with it, and stated weight limits assume ideal conditions. Use adhesive hooks only for light items, well under the stated limit, on sound painted surfaces; follow the removal instructions exactly (usually pulling the tab slowly parallel to the wall); and test in a hidden spot first if your paintwork looks fragile. If in doubt, an over-door hook does the same job with no adhesive at all.",
+            "Tension rods and poles hold by friction and pressure, so their limits are about span and surface: the longer the span, the more a rod sags under load, and smooth or uneven surfaces grip less well. Keep tension storage for light-to-medium loads, re-check the tension after the first week as things settle, and never hang anything heavy or breakable from a tension fixing over a walkway. Over-door brackets, by contrast, fail only on fit — door gap, bracket thickness and rub marks — which is why measuring the gap in millimetres matters more than any weight claim. Freestanding units fail on stability, so wide bases, low centres of gravity and heavy items at the bottom are the whole safety story.",
+            "Before ordering anything, run this checklist: (1) hall width and the passage you must keep; (2) door top gaps in mm for every over-door hook; (3) floor-to-ceiling height where a tension pole will stand; (4) fridge-side gap width, depth and height, plus vent positions; (5) under-sink internal width and height under the trap; (6) under-bed clearance at its lowest point; (7) the footprint and walkway left after any freestanding unit; (8) your tenancy agreement, and written landlord permission if you want anything beyond these no-drill options. Ten minutes with a tape measure is what makes no-drill storage deposit-safe in practice, not the product label."
+          ],
+          "specs": [
+            { "label": "Adhesive hooks", "value": "Light items only; paint-lift risk on removal" },
+            { "label": "Tension rods/poles", "value": "Longer span = more sag; re-check after a week" },
+            { "label": "Over-door hooks", "value": "Fit is everything: measure the gap in mm" },
+            { "label": "Freestanding", "value": "Wide base, heavy items low" }
+          ]
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What no-drill storage is safest for a rental deposit?",
+        "answer": "Freestanding storage that touches no wall — under-bed boxes, low cube units, a fridge-side rolling cart, a clothes rail — carries no deposit risk as long as it fits and is stable. Over-door hooks are low risk if the bracket fits the door gap and does not rub the frame. Adhesive hooks carry the most risk because removal can lift paint, so keep them for light items only."
+      },
+      {
+        "question": "How deep can hallway shoe storage be in a 90cm, 100cm or 110cm hall?",
+        "answer": "Keep at least 75cm of clear passage, 90cm if you can. In a 90cm hall, storage can be at most 15cm deep. In a 100cm hall, up to 25cm deep, though a 17-20cm tilt-out cabinet leaving 80-83cm feels better. In a 110cm hall, a 20cm cabinet still leaves a comfortable 90cm passage, and 35cm is the maximum depth."
+      },
+      {
+        "question": "Do adhesive hooks really come off without damaging paint?",
+        "answer": "Not always. Adhesive bonds to the paint layer, so on weak, old or freshly painted walls, removal can lift paint even when you follow the instructions. Use adhesive hooks only for light items well under the stated weight limit, remove them exactly as directed, and prefer over-door hooks where possible because they involve no adhesive."
+      },
+      {
+        "question": "Why will my over-door hooks not let the door close?",
+        "answer": "The bracket over the top of the door is thicker than the gap between the door and the frame. Measure that gap in millimetres with the door closed and choose brackets thinner than the gap, ideally with felt or foam padding to prevent rub marks on the frame."
+      },
+      {
+        "question": "Are tension poles and rods strong enough for storage?",
+        "answer": "For light-to-medium loads, yes, if the pole's adjustable range comfortably covers your floor-to-ceiling height and it is tensioned firmly. Longer spans sag more under load, so keep heavy items low and light, re-check tension after the first week, and never store heavy or breakable items high on a tension fixing."
+      }
+    ],
+    "relatedArticleSlugs": [
+      "small-entryway-storage-ideas",
+      "small-bathroom-storage-ideas",
+      "small-kitchen-storage-ideas",
+      "best-under-bed-storage-boxes-and-organizers"
+    ],
+    "relatedShopLookSlugs": []
   }
-
 ];
 
 export const EVERGREEN_GUIDES = [
