@@ -49,6 +49,10 @@ export const SEO_OVERRIDES: Record<string, { title: string; description: string 
   "/ideas/small-space-dimensions-guide": {
     title: "Small-Space Dimensions Guide: 50+ Furniture Clearances",
     description: "50+ small-space clearances in one table: walkways, sofa gaps, bed space, desk depth and dining push-back, from published standards."
+  },
+  "/ideas/no-drill-storage-ideas-for-renters": {
+    title: "No-Drill Storage Ideas for Renters: Deposit-Safe UK Guide",
+    description: "No-drill storage ideas for renters: deposit-risk table by room, exact cm to measure first, and hallway, bathroom and kitchen fixes with no drilling."
   }
 };
 
